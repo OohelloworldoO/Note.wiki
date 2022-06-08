@@ -1,5 +1,5 @@
 # Linux-Note1
-
+```
 關機指令:halt -p、poweroff、shutdown
 重新開機:reboot
 新增文字檔:gedit a.txt
@@ -103,3 +103,4 @@ cat <<aaa >a.txt
 >3
 >aaa(輸入就結束)
 
+```
