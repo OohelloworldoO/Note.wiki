@@ -1,1 +1,1 @@
-Welcome to the Note wiki!
+歡迎光臨my home
