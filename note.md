@@ -217,7 +217,7 @@ kill + PID(行程) =中斷，重啟...
 指令前+time 可以看執行時花多少時間
 ```
 
-#Linux 3
+# Linux-Note3
 ```
 Ctrl+z 放在終止並背景執行
 
