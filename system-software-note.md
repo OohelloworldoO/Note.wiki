@@ -32,7 +32,6 @@ calloc 代表 contiguous allocation，用來配置陣列用的記憶體空間，
 釋放之前使用 malloc 或 calloc 函數所配置的記憶體空間。
 * realloc 函數
 改變已配置記憶體空間的大小。
-
 ```
 
 # 結構化的語意
