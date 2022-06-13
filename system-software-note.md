@@ -30,9 +30,9 @@ C 語言動態記憶體配置的相關函數位於 stdlib.h 這個 C 語言的�
 * calloc 函數
 calloc 代表 contiguous allocation，用來配置陣列用的記憶體空間，傳回新空間第一個位元組的記憶體位址，配置的空間會被初始化為 0
 * free 函數
-釋放之前使用 malloc 或 calloc 函數所配置的記憶體空間。
+釋放之前使用 malloc 或 calloc 函數所配置的記憶體空間
 * realloc 函數
-改變已配置記憶體空間的大小。
+改變已配置記憶體空間的大小
 ```
 
 # 結構化的語意
