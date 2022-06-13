@@ -43,7 +43,6 @@ calloc 代表 contiguous allocation，用來配置陣列用的記憶體空間，
 * 分支 if(...)...else(...)
 * 迴圈 for (...)(...),while (...)(...)
 * 函數 a()(...), a();
-
 ```
 編譯器的六大階段:
 * 1.詞彙掃描(Lexer)
