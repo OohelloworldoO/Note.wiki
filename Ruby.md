@@ -10,8 +10,8 @@ Rails是一款使用Ruby程式語言所開發出來的網站開發框架(Web Fra
 Ruby跟Rails的關係就像塑料原料跟塑料成品，沒有原料的話，就不會有成品
 ```
 #Rails設計哲學
-```
 在Rails世界有兩個主要的設計哲學
+```
  * 慣例優於設定(Convention over Configuration CoC)
  * 不要做重複的事(Don't Repeat Yourself DRY)
 ```
