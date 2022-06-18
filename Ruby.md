@@ -90,6 +90,49 @@ Ruby的執行環境(runtime)會盡可能處理所有工作
  * 如果你將兩個陣列相加，你會得到一個更大的新的陣列，而不是指標運算的結果。
  * 大多數的情況下，一切都是一個運算式。（也就是說，while之類的東西實際上會被當做一個rvalue。）
 
+# 迭代 (Iteration)
+Ruby 有兩個常用的特色你可能沒見過  
+ “程式區塊(blocks)” 和迭代子(iterators)”  
+不像使用索引的迴圈(例如 C, C++ 和 pre-1.5 Java)，或是迴圈控制結構(例如 Perl 的 for (@a) {...}，或是 Python 的 for i in aList: ...)
+```
+some_list.each do |this_item|
+  # 我們在程式區塊中
+  # 處理 this_item
+end
+```
+
+# 一切東西都有值
+
+表達式(expression)和敘述(statement)沒有差別，都會有回傳值
+即使那個值是 nil(Ruby中的nil和python中的None類似)
+```
+x = 10
+y = 11
+z = if x < y
+      true
+    else
+      false
+    end
+z # => true
+```
+# Symbols 不是輕量化的字串
+Symbols 就如同一個識別符號  
+一個 symbol 就代表它是”誰”了，而不是代表它是”什麼”  
+```
+irb(main):001:0> :george.object_id == :george.object_id
+=> true
+irb(main):002:0> "george".object_id == "george".object_id
+=> false
+irb(main):003:0>
+```
+
+# 所有東西都是物件
+
+這件事情，讓我想到Linux的"萬物皆檔案"
+
+
+
+
 資料來源網址:  
  * https://railsbook.tw/chapters/01-ecosystem-and-introduction
  * https://www.ruby-lang.org/zh_tw/documentation/ruby-from-other-languages/
