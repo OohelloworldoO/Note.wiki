@@ -36,4 +36,6 @@ Ruby跟Rails的關係就像塑料原料跟塑料成品，沒有原料的話，�
 
 
 
-資料來源網址: https://railsbook.tw/chapters/01-ecosystem-and-introduction
+資料來源網址:  
+ * https://railsbook.tw/chapters/01-ecosystem-and-introduction
+ * https://www.ruby-lang.org/zh_tw/documentation/ruby-from-other-languages/
