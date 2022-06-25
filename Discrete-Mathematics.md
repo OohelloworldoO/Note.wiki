@@ -3,6 +3,12 @@
  * 通常用小寫的英文字母標示命題變數(propositional variable),或稱述言變數(statement variable)  
 也就是命題的變數，常用p、q、r、s...等等字母來代表命題變數  
  * 專門處理命題之邏輯系統稱為命題演算(propositional calculus),或命題邏輯(propositional logic)  
+```
+令p為任一命題，p的否定句(negation) 
+/p(非p)
+conjunction -> p^q (p and q)
+同時為真，p^q為真
+```
 ## 應用
 ## 等值命題
 ## 述詞語量詞
