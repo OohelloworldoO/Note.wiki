@@ -9,19 +9,20 @@
 
 
 # 時間複雜度(Time Complexity)
-```
+
 x=x+1;
-```
+
 執行次數: 1
 
-```
+
 for(int i=0; i<n-1; i++)
 {
   x= x+1;
 }
-```
+
 執行次數: n
-```
+
+
 for (int i = 0; i < n-1; i++)
 {
     for (int j = 0; j < n-1; j++)
@@ -29,7 +30,8 @@ for (int i = 0; i < n-1; i++)
         x = x + 1;
     }
 }
-```
+
+
 執行次數： n^2
 
 ## Big-O
