@@ -40,3 +40,32 @@ Big-O 只顯示演算法執行次數部分的最大指數、最高次方數或�
   
 會這樣表示是因為影響最大的絕對是執行次數裡的最大指數、最高次方  
 
+
+# 空間複雜度(Space Complexity)
+```
+int Sum(int n)
+{
+    int result = 0;
+    for (int i = 1; i <= n; i++)
+    {
+        result += i;
+    }
+    return result;
+}
+```
+這段演算法不論 n 的大小，都會建立一樣個數的變數，也就是說每次執行都是耗費一樣的記憶體空間  
+故空間複雜度為 O(1)  
+
+```
+int[] CreateArray(int n)
+{
+    int[] result = new int[n];
+    for (int i = 0; i < n; i++)
+    {
+        result[i] = i;
+    }
+    return result;
+}
+```
+這段演算法因為會根據使用者輸入的 n 來決定int array大小及記憶體空間  
+故空間複雜度為 O(n)
