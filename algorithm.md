@@ -6,7 +6,6 @@
 
 ## 2.空間複雜度(Space Complexity):執行演算法時需花費的記憶體空間
 
-```
 
 # 時間複雜度(Time Complexity)
 ```
