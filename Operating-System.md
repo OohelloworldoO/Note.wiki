@@ -48,4 +48,8 @@
  * 作業系統是一個控制程式，開機後持續執行管理軟硬體資源，kernal是作業系統運作的基本元件。除了kernal以外，幫助系統運作的程式  
 
  * 電腦系統操作(startup)  
-1.靴帶式程式(bootstrap program)存於 **唯讀記憶體(ROM)** 或 **可消除式唯讀記憶體(EEPROM)**  通常稱為 **韌體(firmware)**    
+1.靴帶式程式(bootstrap program)存於 **唯讀記憶體(ROM)** 或 **可消除式唯讀記憶體(EEPROM)**  通常稱為 **韌體(firmware)**  
+2.將作業系統kernal載入記憶體  
+3.執行第一個行程(init)  
+4.協調事件之中斷(interrupt), Windows、Unix均以相同方式處理  
+(https://github.com/OohelloworldoO/Note/blob/main/pictures/startup.jpg)
