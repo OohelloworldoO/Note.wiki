@@ -52,4 +52,4 @@
 2.將作業系統kernal載入記憶體  
 3.執行第一個行程(init)  
 4.協調事件之中斷(interrupt), Windows、Unix均以相同方式處理  
-(https://github.com/OohelloworldoO/Note/blob/main/pictures/startup.jpg)
+![電腦系統啟動](https://github.com/OohelloworldoO/Note/blob/main/pictures/startup.jpg)
