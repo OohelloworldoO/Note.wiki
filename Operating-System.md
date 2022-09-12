@@ -185,3 +185,13 @@ OS再依地址讀取參數使用，優點是可執行大量參數的傳遞，缺
 
 ![堆疊參數](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E5%A0%86%E7%96%8A%E5%8F%83%E6%95%B8.png)
 
+## Types of System Calls   
+
+系統呼叫可分為:  
+ * 行程控制(Process Control)
+ * 檔案操作(File Manipulation)  
+ * 裝置操作(Device Manipulation)  
+ * 資料維護(Information Maintenance)  
+ * 連線訊(Communication)  
+
+### 1.行程控制(Process Control)系統呼叫  
