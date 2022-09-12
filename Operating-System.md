@@ -136,3 +136,23 @@
 -------------------------------------------------------------
 
 # 2.作業系統結構(System Structure)  
+
+## Operating-System Services  
+作業系統提供執行程式的環境，包含提供特定的服務給程式以及程式的使用者  
+不同的作業系統間提供不同的服務，但基本可以歸類出幾項  
+
+一系列的服務來提供使用者功能性  
+ * User Interface  
+ * Program execution  
+ * I/O operations  
+ * File-system manipulation  
+ * Error detection  
+另外一系列的服務是針對確保系統順利運作而存在  
+ * Resource allocation  
+ * Accounting  
+ * Protection and security  
+
+## User Operating-System Interface  
+
+### System Calls  
+系統呼叫，
