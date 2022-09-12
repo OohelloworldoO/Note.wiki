@@ -23,4 +23,4 @@
  * 應用程式(application program)  
  * 使用者(user)  
 
-[alt 文字](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E9%9B%BB%E8%85%A6%E7%B3%BB%E7%B5%B1.jpg "Logo 標題文字 1")
+(https://github.com/OohelloworldoO/Note/blob/main/pictures/%E9%9B%BB%E8%85%A6%E7%B3%BB%E7%B5%B1.jpg "Logo 標題文字 1")
