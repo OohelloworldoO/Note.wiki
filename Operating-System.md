@@ -155,4 +155,7 @@
 ## User Operating-System Interface  
 
 ### System Calls  
-系統呼叫，
+系統呼叫亦如一般程式之呼叫(Subroutine Call)，可借參數(Parameter)傳遞訊息
+ * 1.暫存器參數(By Register)
+ * 2.地址參數(By Address)  
+ * 3堆疊參數(By Stack)  
