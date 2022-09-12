@@ -157,7 +157,6 @@
 ### System Calls  
 系統呼叫亦如一般程式之呼叫(Subroutine Call)，可借參數(Parameter)傳遞訊息
  * 1.暫存器參數(By Register)
-
 <br/></br>
 使用者程式(User Program)將參數寫入暫存器(Register)，再由作業系統(Operating System)將參數讀取使用  
 因暫存器價值昂貴且反應迅速，故其優點是傳遞速度迅速  
@@ -169,9 +168,19 @@
 
  * 2.地址參數(By Address)  
 
+<br/></br>
+如果參數量大，可將參數在記憶體之儲存地址，從使用者程式傳遞給予OS  
+OS再依地址讀取參數使用，優點是可執行大量參數的傳遞，缺點是速度慢  
+<br/></br>
+
 ![地址參數](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E5%9C%B0%E5%9D%80%E5%8F%83%E6%95%B8.png)
 
  * 3堆疊參數(By Stack)  
+
+<br/></br>
+使用者程式將參數推入(Push)推疊(Stack)，OS再由推疊將參數彈出(Pop)使用  
+優點是執行大量參數的傳遞，且執行步驟井然有序，缺點是速度慢  
+<br/></br>
 
 ![堆疊參數](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E5%A0%86%E7%96%8A%E5%8F%83%E6%95%B8.png)
 
