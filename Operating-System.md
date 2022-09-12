@@ -47,9 +47,23 @@
  * 作業系統有效且公平的分配電腦上的資源(cpu時間、記憶體空間、檔案儲存空間、I/O裝置)    
  * 作業系統是一個控制程式，開機後持續執行管理軟硬體資源，kernal是作業系統運作的基本元件。除了kernal以外，幫助系統運作的程式  
 
+
  * 電腦系統操作(startup)  
 1.靴帶式程式(bootstrap program)存於 **唯讀記憶體(ROM)** 或 **可消除式唯讀記憶體(EEPROM)**  通常稱為 **韌體(firmware)**  
 2.將作業系統kernal載入記憶體  
 3.執行第一個行程(init)  
 4.協調事件之中斷(interrupt), Windows、Unix均以相同方式處理  
-![電腦系統啟動](https://github.com/OohelloworldoO/Note/blob/main/pictures/startup.jpg)
+![電腦系統啟動](https://github.com/OohelloworldoO/Note/blob/main/pictures/startup.jpg)  
+
+ * 作業系統式負責  
+   -管理程式的執行  
+   -預防錯誤或不正成的使用電腦  
+   -注重I/O裝置的操作與控制  
+ * 作業系統創造出一個控制硬體、協調軟體及分配系統資源的韓式集合而成的程式  
+
+## 系統目標
+ * 個人電腦主要是讓使用者可以方便的使用系統  
+ * 大型的多使用者電腦系統主要是讓系統能夠更有效率的運作  
+ * 方便性與效率式互相衝突的  
+ * 早期的電腦系統都考慮效率的問題  
+ * User Interface使得OS在執行的效率之外，更考慮使用上的方便性  
