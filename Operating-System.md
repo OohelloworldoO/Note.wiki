@@ -158,6 +158,13 @@
 系統呼叫亦如一般程式之呼叫(Subroutine Call)，可借參數(Parameter)傳遞訊息
  * 1.暫存器參數(By Register)
 
+<br/></br>
+使用者程式(User Program)將參數寫入暫存器(Register)，再由作業系統(Operating System)將參數讀取使用  
+因暫存器價值昂貴且反應迅速，故其優點是傳遞速度迅速  
+缺點是價格高，且一個暫存器只可傳遞一個參數
+若參數數量多於暫存器數量，則將無法執行      
+<br/></br>
+
 ![暫存器參數](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E6%9A%AB%E5%AD%98%E5%99%A8%E5%8F%83%E6%95%B8.png)
 
  * 2.地址參數(By Address)  
