@@ -157,7 +157,14 @@
 ### System Calls  
 系統呼叫亦如一般程式之呼叫(Subroutine Call)，可借參數(Parameter)傳遞訊息
  * 1.暫存器參數(By Register)
+
 ![暫存器參數](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E6%9A%AB%E5%AD%98%E5%99%A8%E5%8F%83%E6%95%B8.png)
 
  * 2.地址參數(By Address)  
+
+![地址參數](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E5%9C%B0%E5%9D%80%E5%8F%83%E6%95%B8.png)
+
  * 3堆疊參數(By Stack)  
+
+![堆疊參數](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E5%A0%86%E7%96%8A%E5%8F%83%E6%95%B8.png)
+
