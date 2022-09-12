@@ -131,3 +131,8 @@
    -**提高可靠度**:多顆CPU若其中一顆故障，其他的仍可繼續工作，只是系統效能會降低，是一種逐漸降級(grace degradation)或是容錯設計(fault tolerant)  
 <br/></br>
  * NonStop(Tandem)系統號稱不停系統(non-stop)，因他使用輩分硬體及軟體來保證錯誤發生後，程式可以繼續執行  
+ * 對稱多重處理系統(SMP)中的每個處理器都執行一份相同的OS，地位均等  
+
+
+
+## 2.作業系統結構(System Structure)  
