@@ -157,6 +157,7 @@
 ### System Calls  
 系統呼叫亦如一般程式之呼叫(Subroutine Call)，可借參數(Parameter)傳遞訊息
  * 1.暫存器參數(By Register)
+
 <br/></br>
 使用者程式(User Program)將參數寫入暫存器(Register)，再由作業系統(Operating System)將參數讀取使用  
 因暫存器價值昂貴且反應迅速，故其優點是傳遞速度迅速  
