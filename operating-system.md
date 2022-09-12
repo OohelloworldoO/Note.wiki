@@ -22,3 +22,5 @@
  * 作業系統(operating system)  
  * 應用程式(application program)  
  * 使用者(user)  
+
+https://github.com/OohelloworldoO/Note/blob/main/pictures/%E9%9B%BB%E8%85%A6%E7%B3%BB%E7%B5%B1.jpg
