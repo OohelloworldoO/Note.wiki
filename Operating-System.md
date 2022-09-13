@@ -219,7 +219,15 @@ CPU抓取主記憶體(Main Memory)的程式(Program)並執行其工作，稱"行
 一組資料(Data)或一個程式(Program)儲存於連續的記憶體內，以一個名稱代表，稱"檔案(File)"  
 在記憶體建立檔案、存取檔案等等，均須作系統呼叫由OS引導執行  
  * 1.檔案之建立、刪除(Create/Delete File):建立或刪除一個檔案，均會改變記憶體使用情況，必須呼叫OS引導執行  
- * 2.檔案資料存取(Read/Write):存取檔案資料必經之過程:
+ * 2.檔案資料存取(Read/Write):存取檔案資料必經之過程:  
    -開啟檔案(Open File)  
    -存取檔案(Read/Write)  
    -關閉檔案(Close File)  
+
+### 3.檔案屬性(File Attributes)  
+電腦系統各項硬體資源與周邊設備均歸類為裝置(Device)，當行程執行時將會要求分配資源、存取資料  
+這些都是牽動系統的行為，必須作系統呼叫執行:   
+ * 1.裝置之需求與釋放(Request/Release Device):電腦系統中，裝置(Device)是一種資源，當行程(Process)需求或是出某項裝置時，需呼叫OS引導執行  
+ * 2.裝置資料存取(Read/Write):存取裝置資料室I/O行為，需呼叫OS引導執行  
+ * 3.裝置屬性(Device Attributes):為了配合裝置執行I/O的需要，往往需要了解裝置屬性，此時呼叫OS讀取該裝置的屬性(Get Device Attributes);亦或呼叫OS系統設定裝置的屬性(Set Attributes)，以供讀取使用  
+ * 4.邏輯連接(Logical Attach/Detach):於程式(Program)內設定一個名稱(Name)，比擬為某境外裝置，並作存取資料的聯通，稱"邏輯連接"，且需呼叫OS引導執行  
