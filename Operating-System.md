@@ -195,3 +195,31 @@ OS再依地址讀取參數使用，優點是可執行大量參數的傳遞，缺
  * 連線訊(Communication)  
 
 ### 1.行程控制(Process Control)系統呼叫  
+CPU抓取主記憶體(Main Memory)的程式(Program)並執行其工作，稱"行程(Program)"  
+執行過程中，遇行程衝突系統的動作，均須作系統呼叫，由具有安全性的既定程序引導執行  
+
+#### 1.行程的啟動與終止:  
+ * (A)呼叫OS執行載入(load)，將程式指令從主記憶體抓取至CPU執行(Execute)  
+ * (B)呼叫OS執行建立行程(Create Process)，執行完畢後，呼叫OS執行終止行程(Terminate Process)  
+ * (C)在正常情況下，呼叫OS執行終止程式(End Program)，在有錯誤的情況下，摒棄程式(Abort Program)，並印出錯誤訊息  
+
+#### 2.記憶體分配(Allocate and Free Memory)  
+當執行行程時，須配合主記憶體的空間、CPU內的暫存器作資料(data)儲存  
+這些動作均需呼叫OS執行記憶體分配(Allocate)、或釋出記憶體(Free)  
+
+#### 3.行程屬性(Process Attributes)  
+在執行過程中，為了配合其他行程的需要，往往要了解其他行程的屬性，此時呼叫OS讀取其他行程的屬性(Get Process Attributes)  
+亦或呼叫系統設定本身行程的屬性(Set Process Attributes)，以供其他行程觀察使用   
+
+#### 4.行程等待(Wait)  
+在執行過程中，有許多情況需要行程(Process)作等待，等待進入CPU、等待滑鼠事件、等待鍵盤事件...  
+為了執行過程井然有序，呼叫OS執行行程等待  
+
+### 2.檔案管理(File Management)系統呼叫  
+一組資料(Data)或一個程式(Program)儲存於連續的記憶體內，以一個名稱代表，稱"檔案(File)"  
+在記憶體建立檔案、存取檔案等等，均須作系統呼叫由OS引導執行  
+ * 1.檔案之建立、刪除(Create/Delete File):建立或刪除一個檔案，均會改變記憶體使用情況，必須呼叫OS引導執行  
+ * 2.檔案資料存取(Read/Write):存取檔案資料必經之過程:
+   -開啟檔案(Open File)  
+   -存取檔案(Read/Write)  
+   -關閉檔案(Close File)  
