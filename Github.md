@@ -12,3 +12,6 @@ git push origin +現在的分支
 新增/切換分支:  
 git checkout -b +名稱  
  
+合併專案:  
+在你要合併的專案下  
+git merge + 想要合併的專案分支    
