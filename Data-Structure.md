@@ -39,7 +39,16 @@ e.g:
 實作:  
 ![Binary_Search](https://github.com/OohelloworldoO/Note/blob/main/pictures/Binary_Search.png)  
 
+### Recursive Function  
+遞迴(Recursive)的概念是將一個大的問題，分割成許多小問題去解決  
+從程式設計角度來看，函式不單只能被其他函式呼叫，也能被自己呼叫，稱為遞迴(Recursive Function)  
 
+e.g:  
+要做一個5!  
+5 x 4 x 3 x 2 x 1  
+
+實作:  
+![recursive_funciton](https://github.com/OohelloworldoO/Note/blob/main/pictures/recursive_function.png)  
 
 
 
