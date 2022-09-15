@@ -2,21 +2,21 @@
 https只能下載不能上傳  
 下載:git clone + 網址  
 
-### 回推:  
+#### 回推:  
 git status 會看到那些檔案被修改、新增  
 git add +檔案名稱 或是 *.py    
 git commit -m "填寫版本資訊"  --備註      
 git branch / git checkout 看現在的分支  
 git push origin +現在的分支       
 
-### 新增/切換分支:  
+#### 新增/切換分支:  
 git checkout -b +名稱  
  
-### 合併專案:  
+#### 合併專案:  
 在你要合併的專案下  
 git merge + 想要合併的專案分支    
 
-### 與遠端版本同步:  
+#### 與遠端版本同步:  
 git pull origin + 分支  
   
 
