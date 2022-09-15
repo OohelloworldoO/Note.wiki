@@ -34,7 +34,7 @@ n=5
 
 e.g:    
 10 15 25 40 45 55 60 80 90  
-搜尋55  
+搜尋60  
 
 實作:  
 ![Binary_Search](https://github.com/OohelloworldoO/Note/blob/main/pictures/Binary_Search.png)  
