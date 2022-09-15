@@ -28,3 +28,7 @@ n=5
 ![selection_sort](https://github.com/OohelloworldoO/Note/blob/main/pictures/selection_sort.png)
 
 ### Binary Search  
+
+
+參考資料: https://ithelp.ithome.com.tw/users/20121027/ironman/4552  
+參考書:洪逸 資料結構、洪捷 演算法  
