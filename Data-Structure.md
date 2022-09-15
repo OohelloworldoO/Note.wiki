@@ -83,6 +83,18 @@ F(n ) = F( n-1 ) + F( n-2 )
 實作:  
 ![fibonacci_seqeuence](https://github.com/OohelloworldoO/Note/blob/main/pictures/fibonacci_sequence.png)  
 
+
+
+
+
+
+
+
+<br/></br>  
+<br/></br>  
+<br/></br>  
+<br/></br>  
+<br/></br>  
 參考網站:  
 https://ithelp.ithome.com.tw/users/20121027/ironman/4552  
 https://ithelp.ithome.com.tw/users/20111557/ironman/2110  
