@@ -16,4 +16,8 @@ git checkout -b +名稱
 在你要合併的專案下  
 git merge + 想要合併的專案分支    
 
+與遠端版本同步:  
+git push origin main  
+  
+
 忘記的話看老師的影片 https://www.facebook.com/ccckmit/videos/781852066355844/?idorvanity=266037214366597  
