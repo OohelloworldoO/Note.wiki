@@ -38,3 +38,12 @@ e.g:
 
 實作:  
 ![Binary_Search](https://github.com/OohelloworldoO/Note/blob/main/pictures/Binary_Search.png)  
+
+
+
+
+
+
+
+參考網站: https://ithelp.ithome.com.tw/users/20121027/ironman/4552  
+參考書: 洪逸 資料結構、洪捷 演算法  
