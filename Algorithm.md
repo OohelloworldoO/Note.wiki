@@ -68,4 +68,6 @@ int[] CreateArray(int n)
 }
 ```
 這段演算法因為會根據使用者輸入的 n 來決定int array大小及記憶體空間  
-故空間複雜度為 O(n)
+故空間複雜度為 O(n)  
+
+### 1-1 Asymptotic Notation   
