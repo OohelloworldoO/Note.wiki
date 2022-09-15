@@ -28,7 +28,12 @@ n=5
 ![selection_sort](https://github.com/OohelloworldoO/Note/blob/main/pictures/selection_sort.png)
 
 ### Binary Search  
+在執行前有個必需條件，資料列需要是已經排序好的狀態  
+原理是再已排序好的資料列中找出中間值，再將搜尋的目標值與中間值做比較  
+如果目標值小於中間值，則往左邊資料列尋找  
 
+e.g:    
+10 15 25 40 45 55 60 80 90  
+搜尋55  
 
-參考資料: https://ithelp.ithome.com.tw/users/20121027/ironman/4552  
-參考書:洪逸 資料結構、洪捷 演算法  
+實作:  
