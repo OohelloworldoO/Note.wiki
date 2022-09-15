@@ -26,3 +26,5 @@ n=5
 
 實作:  
 ![selection_sort](https://github.com/OohelloworldoO/Note/blob/main/pictures/selection_sort.png)
+
+### Binary Search  
