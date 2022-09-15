@@ -47,3 +47,17 @@ git pull origin + 分支
 當master有Bug時，會緊急產生hotfix的分支修復  
 修完後再合併回master，也同時會合併到Develop分支  
 為何要合併到Develop呢?因為不這樣做，當Develop就會有此Bug  
+
+#### Release  
+當認為Develop分支夠成熟了，就可以把Develop分支合併到Release分支  
+在這邊進行算是上線前的最後測試，測試完成後，Release分支將會同時合併到Master以及Develop這兩個分支上  
+Master分支是上線版本，而合併回Develop分支的目的，是因為可能在Release，分支上還會側道並修正一些問題  
+所以需要跟Develop分支同步，免得之後的版本又再度出現同樣的問題  
+
+#### Feature  
+當要開始新增功能時，就是使用Feature分支的時候，Feature分支都是從Develop分支來的  
+完成後會再並回Develop分支  
+
+容易遭遇的問題:多個Feature合併時容易遇到衝突，顧Feature branch的功能最好切越小越好  
+並且縮短開發時程，降低衝突機率  
+
