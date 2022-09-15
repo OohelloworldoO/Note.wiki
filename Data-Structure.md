@@ -37,3 +37,4 @@ e.g:
 搜尋55  
 
 實作:  
+![Binary_Search](https://github.com/OohelloworldoO/Note/blob/main/pictures/Binary_Search.png)  
