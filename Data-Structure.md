@@ -27,6 +27,9 @@ n=5
 實作:  
 ![selection_sort](https://github.com/OohelloworldoO/Note/blob/main/pictures/selection_sort.png)
 
+
+<br/></br>  
+
 ### Binary Search  
 在執行前有個必需條件，資料列需要是已經排序好的狀態  
 原理是再已排序好的資料列中找出中間值，再將搜尋的目標值與中間值做比較  
@@ -38,6 +41,8 @@ e.g:
 
 實作:  
 ![Binary_Search](https://github.com/OohelloworldoO/Note/blob/main/pictures/Binary_Search.png)  
+
+<br/></br>  
 
 ### Recursive Function  
 遞迴(Recursive)的概念是將一個大的問題，分割成許多小問題去解決  
@@ -66,8 +71,17 @@ e.g:
 ![recursive_funciton](https://github.com/OohelloworldoO/Note/blob/main/pictures/recursive_function.png)  
 
 
+### Fibonacci Sequence  
+0,1,1,2,3,5,8,13,21,34,55,89,....  
+第0項值是0，第1項值是1，其他值會等於本身前兩項的值相加，因此公式可以定義為:  
+F(0) = 0  
+F(1) = 1  
+F(n ) = F( n-1 ) + F( n-2 )  
 
+<br/></br>  
 
+實作:  
+![fibonacci_seqeuence](https://github.com/OohelloworldoO/Note/blob/main/pictures/fibonacci_sequence.png)  
 
 參考網站:  
 https://ithelp.ithome.com.tw/users/20121027/ironman/4552  
