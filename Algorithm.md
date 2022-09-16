@@ -119,16 +119,35 @@ Asymptotic Notation(漸進符號)是所有能夠描述演算法趨勢的"函數�
 Big-Theta(Θ(⋅))是同時找到f(n)的「上界(upper bound)」與「下界(lower bound)」，像是三明治一樣把f(n)夾住  
 若把「上界」與「下界」分開來看，就是Big-O與Big-Omega  
 
+### O−Notation，Big-O  
+
+一般談論的演算法之複雜度，經常是指Big-O，因為在估算成本時，最想知道的是**上界(upper bound)"  
+
+Big-O定義如下：  
+
+O(g(n))={f(n)：存在正整數c,n0,並且對於所有n≥n0,滿足0≤f(n)≤cg(n)}  
+根據定義，可以將Big-O視為Big-Theta(Θ(⋅))的「上半部」，其以「簡單函數g(n)」描述f(n)在資料量夠大時，「最多」會達到怎麼樣的趨勢  
 
 
+![big-o](https://github.com/OohelloworldoO/Note/blob/main/pictures/Big-O.png)  
+
+繼續以f(n)=6n+4為例，若選g(n)=n,c=7,n0=4，即可滿足：  
+
+0≤6n+4≤7n,∀n≥4  
+表示f(n)之"上界"趨勢能夠以g(n)=7n描述  
 
 
+同樣的，把係數放進正整數c裡面，f(n)之複雜度在Big-O的定義下，可以用簡單函數g(n)=n表示：  
 
+ * f(n)∈O(n)，或者  
+ * f(n)=O(n)  
 
+再多看幾個例子：  
 
+ * 若f(n)=6n3+5n2−4nlogn+3，那麼此函數之複雜度為f(n)=O(n3)  
+ * 若f(n)=2，此函數之複雜度為f(n)=O(1)，表示此演算法之效率「與資料量多寡無關」，又稱為常數時間(constant time)的複雜度  
 
-
-參考資料:  
+參考資料:    
 http://alrightchiu.github.io/SecondRound/complexityasymptotic-notationjian-jin-fu-hao.html  
 
 
