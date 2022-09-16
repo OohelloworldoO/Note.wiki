@@ -284,10 +284,18 @@ OS的原則分成
  * 微核心-Mach  
 <br/></br>  
 
-#### 簡易架構(Simple Structure)  
+#### 簡易架構(Simple Structure)   
+
 有些系統在設計之初，是以當時的需求與環境而著手設計，隨著時間的改變謝統需求增加，再將新的要求增設於原有設計上  
 如此未考量整體前瞻性的設計，見招拆招的設計方式稱為"簡易架構(Simple Structure)"  
 **優點是不必考量未知的難題，比較容易設計**  
 **缺點是沒有整體規劃，以致系統雜亂互相干擾**  
 MS-DOS之系統架構即是一個典型範例，當初設計時因無前例可循，僅就當時的需求作設計，以後需求增加，為了相容性，繼續在原有的架構上增加設計  
-我們可以看到應用程式(Application Program)、常駐系統程式(Resident System Program)
+我們可以看到應用程式(Application Program)、常駐系統程式(Resident System Program)、裝置驅動程式(MS-DOS Device Driver)不僅均可互相連通  
+還可各自直接連通BIOS，如此權責混亂互相干擾，以致效果不彰  
+
+#### 階層架構(Layered Approach)  
+階層架構是一種負責任的系統架構，第N層的執行能力來自第N-1層提供的服務，也只關心第N-1層所發生的錯誤，整體系統沒有複雜牽扯的干擾  
+MS-DOS之OS/2作業系統，即是階層架構實例，OS/2是一優秀的MS-DOS作業系統可執行多人多工(Multitasks)與雙模式(Dual Mode)操作，整體系統沒有複雜牽絆的干擾  
+
+#### 微核心(Microkernel)  
