@@ -79,6 +79,25 @@ Asymptotic Notation是用來描述兩個函數當n夠大時，其成長速率上
 因此，若當n夠大時，f(n)成長的速度較g(n)快，則就代表當處理夠多的資料量時，A演算法所需的時間成長速度會較B演算法還來的快  
 因此A的效率就較B不好     
 <br/></br>  
+
+ * Θ− Notation，Big-Theta  
+Asymptotic Notation(漸進符號)是所有能夠描述演算法趨勢的"函數之集合"  
+ * 非負函數f(n):描述演算法之趨勢  
+ * 非負函數g(n):簡單函數  
+
+若滿足以下定義:  
+
+Θ(g(n))={f(n)：存在正整數c1,c2,n0,並且對於所有n≥n0,滿足0≤c1g(n)≤f(n)≤c2g(n)}  
+
+表示g(n)為f(n)趨勢之「邊界」(bound)，即可使用g(n)來描述f(n)之趨勢，以f(n)∈Θ(g(n))表示(也會看到f(n)=Θ(g(n))，但切記，Θ(g(n))是一個集合)  
+
+![Big-Theta](https://github.com/OohelloworldoO/Note/blob/main/pictures/%CE%98%E2%88%92%20Notation%EF%BC%8CBig-Theta.png)  
+
+
+
+
+
+
 參考資料:  
 http://alrightchiu.github.io/SecondRound/complexityasymptotic-notationjian-jin-fu-hao.html  
 
