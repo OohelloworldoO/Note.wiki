@@ -93,7 +93,15 @@ Asymptotic Notation(漸進符號)是所有能夠描述演算法趨勢的"函數�
 
 ![Big-Theta](https://github.com/OohelloworldoO/Note/blob/main/pictures/%CE%98%E2%88%92%20Notation%EF%BC%8CBig-Theta.png)  
 
+舉例來說，若有一個演算法之區是可以用**f(n)=6n+4**代表，那麼以下兩個g(n)都能夠在Θ(g(n))的定義下視為f(n)的「邊界」：  
+ * 若g(n)=2n，取c1=2,c2=4,n0=2，則滿足：  
 
+0≤2(2n)≤6n+4≤4(2n),∀n≥2，圖左  
+也就是說，當資料量n≥2，f(n)=6n+4的值往上不會超過8n，往下不會低於4n  
+若g(n)=5n，取c1=1,c2=2,n0=1，則滿足：  
+
+0≤1(5n)≤6n+4≤2(5n),∀n≥1，圖右      
+同理，當資料量n≥1，f(n)=6n+4的值往上不會超過10n，往下不會低於5n  
 
 
 
