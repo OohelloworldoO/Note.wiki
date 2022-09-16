@@ -74,3 +74,7 @@ int[] CreateArray(int n)
 https://ccckmit.github.io/aibook/htm/hillClimbing.html  
 
 ## 1-1 Asymptotic Notation   
+Asymptotic Notation是用來描述兩個函數當n夠大時，其成長速率上的關係  
+若我們將兩個演算法A和B中做了多少運算或是處理多少資料表是成輸入資料筆數的函數f(n)和g(n)時，我們就可以用Asymptotic notation來比較演算法之間的效率  
+因此，若當n夠大時，f(n)成長的速度較g(n)快，則就代表當處理夠多的資料量時，A演算法所需的時間成長速度會較B演算法還來的快  
+因此A的效率就較B不好     
