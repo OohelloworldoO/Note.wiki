@@ -224,7 +224,8 @@ CPU抓取主記憶體(Main Memory)的程式(Program)並執行其工作，稱"行
    -存取檔案(Read/Write)  
    -關閉檔案(Close File)  
 
-### 3.檔案屬性(File Attributes)  
+### 3.裝置管理(Device Management)系統呼叫  
+ 
 電腦系統各項硬體資源與周邊設備均歸類為裝置(Device)，當行程執行時將會要求分配資源、存取資料  
 這些都是牽動系統的行為，必須作系統呼叫執行:   
  * 1.裝置之需求與釋放(Request/Release Device):電腦系統中，裝置(Device)是一種資源，當行程(Process)需求或是出某項裝置時，需呼叫OS引導執行  
