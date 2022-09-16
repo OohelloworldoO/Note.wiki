@@ -232,3 +232,12 @@ CPU抓取主記憶體(Main Memory)的程式(Program)並執行其工作，稱"行
  * 2.裝置資料存取(Read/Write):存取裝置資料室I/O行為，需呼叫OS引導執行  
  * 3.裝置屬性(Device Attributes):為了配合裝置執行I/O的需要，往往需要了解裝置屬性，此時呼叫OS讀取該裝置的屬性(Get Device Attributes);亦或呼叫OS系統設定裝置的屬性(Set Attributes)，以供讀取使用  
  * 4.邏輯連接(Logical Attach/Detach):於程式(Program)內設定一個名稱(Name)，比擬為某境外裝置，並作存取資料的聯通，稱"邏輯連接"，且需呼叫OS引導執行  
+
+### 4.資料維護(Information Maintenance)系統呼叫  
+
+隨著時間的改變，將資料更新是謂"資料維護(Information Maintanance)"  
+如果是系統資料的更新，為了安全，需做OS呼叫執行:  
+ * 1.設定時間或日期(Set Time or Date):電腦內部有計時裝置，配合計時器的運轉，OS對映顯示時間及日期  
+因是OS的管轄部分，如果更新顯示時間或日期，需呼叫OS引導執行  
+ * 2.存取系統資料(Get/Set System Data):  OS的資料牽涉電腦的整體運作，故其任何更新之改變須呼叫OS引導執行  
+ * 3.存取行程、檔案、或裝置之屬性(Get/Set Process、File 
