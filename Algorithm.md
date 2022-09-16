@@ -80,7 +80,7 @@ Asymptotic Notation是用來描述兩個函數當n夠大時，其成長速率上
 因此A的效率就較B不好     
 <br/></br>  
 
- * Θ− Notation，Big-Theta  
+### Θ− Notation，Big-Theta  
 Asymptotic Notation(漸進符號)是所有能夠描述演算法趨勢的"函數之集合"  
  * 非負函數f(n):描述演算法之趨勢  
  * 非負函數g(n):簡單函數  
