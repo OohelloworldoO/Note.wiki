@@ -95,6 +95,6 @@ Asymptotic Notation是用來描述兩個函數當n夠大時，其成長速率上
 
 
 參考資料:  
-http://alrightchiu.github.io/SecondRound/complexityasymptotic-notationjian-jin-fu-hao.html
+http://alrightchiu.github.io/SecondRound/complexityasymptotic-notationjian-jin-fu-hao.html  
 參考書:
 洪捷 演算法  
