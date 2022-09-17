@@ -224,7 +224,14 @@ Littel-omega(ω(⋅))的定義:
 
  * 不管矩陣大小(size)有多大，一定能夠利用index在O(1)時間，對矩陣的元素做存取，例如Array[index]=5  
  * 不管Linked list長度有多長，一定能夠在O(1)時間，在list的front指標後新增節點(insert node at the front)  
+<br/></br>  
+<br/></br>  
 參考：[Linked List: 新增資料、刪除資料、反轉](http://alrightchiu.github.io/SecondRound/linked-list-xin-zeng-zi-liao-shan-chu-zi-liao-fan-zhuan.html#front)    
+<br/></br>  
+<br/></br>  
+<br/></br>  
+<br/></br>  
+
 
 參考資料：
 [Introduction to Algorithms, Ch3](http://www.amazon.com/Introduction-Algorithms-Edition-Thomas-Cormen/dp/0262033844)  
