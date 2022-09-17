@@ -229,7 +229,7 @@ Littel-omega(ω(⋅))的定義:
 參考：[Linked List: 新增資料、刪除資料、反轉](http://alrightchiu.github.io/SecondRound/linked-list-xin-zeng-zi-liao-shan-chu-zi-liao-fan-zhuan.html#front)   
 
 
-**Note**  
+ **Note**  
 1.
  * Asymptotic Notation的產生是用於表示兩個函數間的關係。若用f(n)<g(n)來表示f(n)的growth order比g(n)的growth order小是不正確的  
 <br/></br>  
