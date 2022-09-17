@@ -194,8 +194,20 @@ Littel-o(o(⋅))的定義:
 
 <br/></br>  
 
+比較Big-O(O(⋅))與Littel-o(o(⋅))：    
 
+ * 2n=o(n2)  
+ * 2n=O(n)  
+ * 2n2=o(n!)  
+ * 2n2=O(n2)  
 
+### ω−Notation，Littel-omega  
+
+Littel-omega(ω(⋅))的定義:  
+ * ω(g(n))={f(n)：對於所有正整數c,存在正整數n0,使得對於所有n≥n0,0≤cg(n)≤f(n)}  
+
+同理，f(n)=ω(g(n))要求g(n)的「成長率」遠遠小於f(n)，等同於滿足以下極限關係式：  
+![Little-omega](https://github.com/OohelloworldoO/Note/blob/main/pictures/Little-omega%E7%9A%84%E5%AE%9A%E7%BE%A9.png)  
 
 
 參考書:
