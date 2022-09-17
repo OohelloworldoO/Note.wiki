@@ -249,8 +249,17 @@ Littel-omega(ω(⋅))的定義:
  * 當f(n)=o(g(n))，稱g(n)是f(n)的asymptotically strict upper bound  
  * 當f(n)=ω(g(n))，稱g(n)是f(n)的asymptotically strict lower bound  
 
+3.  
+Asymptotic Notation皆為函數的集合  
+在此處，和一般的表示法較不同的是:  
 
-  
+ * 若一函數f(n)屬於O(g(n))，並不寫成f(n)∈ O(g(n))，而是**f(n)=O(g(n))**    
+ 
+綜合來看，O(g(n))所代表的意義為一個函數的集合，其內的函數的 growth order均 <=g(n)的growth order  
+e.g:  
+3n^2+2n、2n+3、logn...等等函數都是屬於O(n^2)這個集合中  
+
+
 <br/></br>  
 <br/></br>  
 <br/></br>  
