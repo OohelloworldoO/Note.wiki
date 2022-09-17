@@ -230,17 +230,16 @@ Littel-omega(ω(⋅))的定義:
 
 
 **Note**  
-```
 1.
-Asymptotic Notation的產生是用於表示兩個函數間的關係。若用f(n)<g(n)來表示f(n)的growth order比g(n)的growth order小是不正確的
+ * Asymptotic Notation的產生是用於表示兩個函數間的關係。若用f(n)<g(n)來表示f(n)的growth order比g(n)的growth order小是不正確的  
+<br/></br>  
+2.  
+ * 當f(n)=O(g(n))，稱g(n)是f(n)的asymptotically upper bound  
+ * 當f(n)=Ω(g(n))，稱g(n)是f(n)的asymptotically lower bound  
+ * 當f(n)=Θ(g(n))，稱g(n)是f(n)的asymptotically tight bound  
+ * 當f(n)=o(g(n))，稱g(n)是f(n)的asymptotically strict upper bound  
+ * 當f(n)=ω(g(n))，稱g(n)是f(n)的asymptotically strict lower bound  
 
-2.
-當f(n)=O(g(n))，稱g(n)是f(n)的asymptotically upper bound
-當f(n)=Ω(g(n))，稱g(n)是f(n)的asymptotically lower bound
-當f(n)=Θ(g(n))，稱g(n)是f(n)的asymptotically tight bound
-當f(n)=o(g(n))，稱g(n)是f(n)的asymptotically strict upper bound
-當f(n)=ω(g(n))，稱g(n)是f(n)的asymptotically strict lower bound
-```
 
   
 <br/></br>  
