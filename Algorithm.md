@@ -215,7 +215,8 @@ Littel-omega(ω(⋅))的定義:
  * 4n2=ω(logn)  
  * 4n2=Ω(n2)  
 
-
+常見的時間複雜度之效率比較:  
+![compare all the Complxity](https://github.com/OohelloworldoO/Note/blob/main/pictures/compare%20all%20the%20Complexity.png)  
 
 參考書:
 洪捷 演算法  
