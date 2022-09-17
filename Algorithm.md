@@ -96,7 +96,7 @@ Asymptotic Notation(漸進符號)是所有能夠描述演算法趨勢的"函數�
 
 若滿足以下定義:  
 
-Θ(g(n))={f(n)：存在正整數c1,c2,n0,並且對於所有n≥n0,滿足0≤c1g(n)≤f(n)≤c2g(n)}  
+ * Θ(g(n))={f(n)：存在正整數c1,c2,n0,並且對於所有n≥n0,滿足0≤c1g(n)≤f(n)≤c2g(n)}  
 
 表示g(n)為f(n)趨勢之「邊界」(bound)，即可使用g(n)來描述f(n)之趨勢，以f(n)∈Θ(g(n))表示(也會看到f(n)=Θ(g(n))，但切記，Θ(g(n))是一個集合)  
 
@@ -130,21 +130,23 @@ Big-Theta(Θ(⋅))是同時找到f(n)的「上界(upper bound)」與「下界(lo
 
 ### O−Notation，Big-O  
 
-一般談論的演算法之複雜度，經常是指Big-O，因為在估算成本時，最想知道的是**上界(upper bound)"  
+一般談論的演算法之複雜度，經常是指Big-O，因為在估算成本時，最想知道的是**上界(upper bound)**  
 
 Big-O定義如下：  
 
-O(g(n))={f(n)：存在正整數c,n0,並且對於所有n≥n0,滿足0≤f(n)≤cg(n)}  
+ * O(g(n))={f(n)：存在正整數c,n0,並且對於所有n≥n0,滿足0≤f(n)≤cg(n)}  
+<br/></br>  
+
 根據定義，可以將Big-O視為Big-Theta(Θ(⋅))的「上半部」，其以「簡單函數g(n)」描述f(n)在資料量夠大時，「最多」會達到怎麼樣的趨勢  
 
 
 ![big-o](https://github.com/OohelloworldoO/Note/blob/main/pictures/Big-O.png)  
 
-繼續以f(n)=6n+4為例，若選g(n)=n,c=7,n0=4，即可滿足：  
+繼續以f(n)=6n+4為例，若選g(n)=n, c=7,n0=4，即可滿足：  
 
-0≤6n+4≤7n,∀n≥4  
+ * 0≤6n+4≤7n,∀n≥4  
 (∀全稱量詞，即存在任意的意思)  
-表示f(n)之"上界"趨勢能夠以g(n)=7n描述  
+ * 表示f(n)之"上界"趨勢能夠以g(n)=7n描述  
 
 
 同樣的，把係數放進正整數c裡面，f(n)之複雜度在Big-O的定義下，可以用簡單函數g(n)=n表示：  
@@ -154,18 +156,30 @@ O(g(n))={f(n)：存在正整數c,n0,並且對於所有n≥n0,滿足0≤f(n)≤cg
 
 再多看幾個例子：  
 
- * 若f(n)=6n3+5n2−4nlogn+3，那麼此函數之複雜度為f(n)=O(n3)  
- * 若f(n)=2，此函數之複雜度為f(n)=O(1)，表示此演算法之效率「與資料量多寡無關」，又稱為常數時間(constant time)的複雜度  
+ * 若f(n)=6n3+5n2−4nlogn+3，那麼此函數之複雜度為f(n)=O(n^3)  
+ * 若f(n)=2，此函數之複雜度為f(n)=O(1)，表示此演算法之效率「與資料量多寡無關」，又稱為常數時間**(constant time)**的複雜度  
 
 參考資料:    
 http://alrightchiu.github.io/SecondRound/complexityasymptotic-notationjian-jin-fu-hao.html  
 
+### Ω−Notation，Big-Omega  
+若想知道某個演算法"至少"需要多少時間時，便可以Big-Omega來估算"下界(lower bound)  
+<br/></br>  
 
+Big-Omega的定義:  
 
+ * Ω(g(n))={f(n)：存在正整數c,n0,並且對於所有n≥n0,滿足0≤cg(n)≤f(n)}  
+<br/></br>  
 
+Big-Omega可以視為Big-Theta(Θ(⋅))的"下半部"，其以"簡單函數g(n)"描述f(n)在資料量夠大時，"至少"會達到怎樣的趨勢  
 
+以f(n)=6n+4為例，f(n)之複雜度在Big-Omega的定義下，可以用簡單函數g(n)=n表示  
 
+ * f(n)∈Ω(n)，或者  
+ * f(n)=Ω(n)  
 
+Big-O(O(⋅))與Big-Omega(Ω(⋅))是夾得"比較緊的(tight)"上界和下界
+Littel-o(o(⋅))與Littel-omega(ω(⋅))，表示「沒有那麼緊的」上下界  
 
 
 
