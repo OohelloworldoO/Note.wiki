@@ -159,8 +159,7 @@ Big-O定義如下：
  * 若f(n)=6n3+5n2−4nlogn+3，那麼此函數之複雜度為f(n)=O(n^3)  
  * 若f(n)=2，此函數之複雜度為f(n)=O(1)，表示此演算法之效率「與資料量多寡無關」，又稱為常數時間**(constant time)**的複雜度  
 
-參考資料:    
-http://alrightchiu.github.io/SecondRound/complexityasymptotic-notationjian-jin-fu-hao.html  
+ 
 
 ### Ω−Notation，Big-Omega  
 若想知道某個演算法"至少"需要多少時間時，便可以Big-Omega來估算"下界(lower bound)  
@@ -225,6 +224,14 @@ Littel-omega(ω(⋅))的定義:
 
  * 不管矩陣大小(size)有多大，一定能夠利用index在O(1)時間，對矩陣的元素做存取，例如Array[index]=5  
  * 不管Linked list長度有多長，一定能夠在O(1)時間，在list的front指標後新增節點(insert node at the front)，參考：[Linked List: 新增資料、刪除資料、反轉](http://alrightchiu.github.io/SecondRound/linked-list-xin-zeng-zi-liao-shan-chu-zi-liao-fan-zhuan.html#front)  
+參考資料：
+[Introduction to Algorithms, Ch3](http://www.amazon.com/Introduction-Algorithms-Edition-Thomas-Cormen/dp/0262033844)  
+[Fundamentals of Data Structures in C++, Ch1](http://www.amazon.com/Fundamentals-Data-Structures-Ellis-Horowitz/dp/0929306376)  
+[KhanAcademy：Asymptotic notation](https://www.khanacademy.org/computing/computer-science/algorithms/asymptotic-notation/a/asymptotic-notation)  
+[Big-O Algorithm Complexity Cheat Sheet](http://bigocheatsheet.com/)  
+[Infinite Loop：複雜度分析 - Complexity Analysis](http://program-lover.blogspot.tw/2008/10/complexity-analysis.html)
+[MyCodeSchool：Insertion sort algorithm](https://www.youtube.com/watch?v=i-SKeOcBwko)      
+[Complxity : Asymptotic Notation](http://alrightchiu.github.io/SecondRound/complexityasymptotic-notationjian-jin-fu-hao.html)   
 
 參考書:
 洪捷 演算法  
