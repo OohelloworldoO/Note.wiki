@@ -217,6 +217,14 @@ Littel-omega(ω(⋅))的定義:
 
 常見的時間複雜度之效率比較:  
 ![compare all the Complxity](https://github.com/OohelloworldoO/Note/blob/main/pictures/compare%20all%20the%20Complexity.png)  
+(成本越高，表示效率越差)  
+
+ **O(1)<O(logN)<O(N)<O(NlogN)<O(N2)<O(2N)<O(N!)**  
+
+最有效率的是常數的時間複雜度(O(1))，意思其「運算成本與資料量無關」，所以不管資料量多大，保證能夠在「可數(countable)、有限(finite)」的時間內完成，例如：  
+
+ * 不管矩陣大小(size)有多大，一定能夠利用index在O(1)時間，對矩陣的元素做存取，例如Array[index]=5  
+ * 不管Linked list長度有多長，一定能夠在O(1)時間，在list的front指標後新增節點(insert node at the front)，參考：[Linked List: 新增資料、刪除資料、反轉](http://alrightchiu.github.io/SecondRound/linked-list-xin-zeng-zi-liao-shan-chu-zi-liao-fan-zhuan.html#front)  
 
 參考書:
 洪捷 演算法  
