@@ -233,7 +233,7 @@ Littel-omega(ω(⋅))的定義:
 <br/></br>  
 
 
-參考資料：
+參考資料：  
 [Introduction to Algorithms, Ch3](http://www.amazon.com/Introduction-Algorithms-Edition-Thomas-Cormen/dp/0262033844)  
 [Fundamentals of Data Structures in C++, Ch1](http://www.amazon.com/Fundamentals-Data-Structures-Ellis-Horowitz/dp/0929306376)  
 [KhanAcademy：Asymptotic notation](https://www.khanacademy.org/computing/computer-science/algorithms/asymptotic-notation/a/asymptotic-notation)  
