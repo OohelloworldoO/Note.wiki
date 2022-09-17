@@ -80,6 +80,15 @@ Asymptotic Notation是用來描述兩個函數當n夠大時，其成長速率上
 因此A的效率就較B不好     
 <br/></br>  
 
+### 使用Asymptotic Notation的優點  
+若能得知各個演算法的Complexity(複雜度)，便能決定哪個演算法較有效率  
+
+但是並非所有演算法都像只有兩個迴圈的Insertion Sort那麼簡潔而容易分析  
+所以在評估演算法之Complxity(複雜度)時，常使用Asymptotic Notation(漸進符號)  
+概念為:    
+ * 希望能以"簡單的函數"(例如N^2、InN等等)來描述Complxity(複雜度)的"趨勢"，特別是針對資料量非常大的時候  
+<br/></br>  
+
 ### Θ− Notation，Big-Theta  
 Asymptotic Notation(漸進符號)是所有能夠描述演算法趨勢的"函數之集合"  
  * 非負函數f(n):描述演算法之趨勢  
