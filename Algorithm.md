@@ -209,6 +209,13 @@ Littel-omega(ω(⋅))的定義:
 同理，f(n)=ω(g(n))要求g(n)的「成長率」遠遠小於f(n)，等同於滿足以下極限關係式：  
 ![Little-omega](https://github.com/OohelloworldoO/Note/blob/main/pictures/Little-omega%E7%9A%84%E5%AE%9A%E7%BE%A9.png)  
 
+比較Big-Omega(Ω(⋅))與Littel-omega(ω(⋅))：  
+
+ * 4n2=ω(n)  
+ * 4n2=ω(logn)  
+ * 4n2=Ω(n2)  
+
+
 
 參考書:
 洪捷 演算法  
