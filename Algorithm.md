@@ -181,9 +181,18 @@ Big-Omega可以視為Big-Theta(Θ(⋅))的"下半部"，其以"簡單函數g(n)"
 Big-O(O(⋅))與Big-Omega(Ω(⋅))是夾得"比較緊的(tight)"上界和下界
 Littel-o(o(⋅))與Littel-omega(ω(⋅))，表示「沒有那麼緊的」上下界  
 
+<br/></br>  
 
+### o−Notation，Littel-o  
 
+Littel-o(o(⋅))的定義:  
+ * o(g(n))={f(n)：對於所有正整數c,存在正整數n0,使得對於所有n≥n0,0≤f(n)≤cg(n)}  
+<br/></br>  
 
+因為定義中是「對於所有正整數c」，因此f(n)=o(g(n))務必要求g(n)的「成長率」遠遠大於f(n)，等同於滿足以下極限關係式：  
+![Little-o](https://github.com/OohelloworldoO/Note/blob/main/pictures/Little-o%E7%9A%84%E5%AE%9A%E7%BE%A9.png)  
+
+<br/></br>  
 
 
 
