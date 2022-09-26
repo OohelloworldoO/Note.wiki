@@ -498,4 +498,6 @@ KGDB(Linux的)和WinDBG中(Windows)中有一些這樣的OS的調試器
  * 帳號資訊(Accouting information):CPU和實際時間的使用數量、時限、帳號工作或行程號碼  
  * 輸出入狀態資訊(I/O status information):配置給行程的輸出入裝置，開啟檔案的串列
 ![行程控制表PCB](https://github.com/OohelloworldoO/Note/blob/main/pictures/PCB.png)  
+![](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E5%9C%A8%E8%A1%8C%E7%A8%8B%E9%96%93%E4%BE%86%E5%9B%9E%E9%81%8B%E8%BD%89%E7%9A%84%E7%8B%80%E6%B3%81.png)  
+
 
