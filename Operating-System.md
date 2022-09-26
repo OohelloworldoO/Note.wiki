@@ -485,3 +485,17 @@ KGDB(Linux的)和WinDBG中(Windows)中有一些這樣的OS的調試器
  * 就緒(ready):該行程正等待指定一個處理器  
  * 結束(terminated):該行程完成執行  
 ![行程狀態圖](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E8%A1%8C%E7%A8%8B%E7%8B%80%E6%85%8B%E5%9C%96.png)  
+
+##  3.1.3行程控制表(Process Control Block(PCB) )  
+
+每一個行程在OS之中都對應著一個行程控制表(PCB)也可稱為任務控制表(task control block)  
+
+ * 行程狀態(Process state):running、waiting  
+ * 程式計數器(Program counter):指出行程接著要執行的指令位址  
+ * CPU暫存器(CPU registers):所有暫存器內容  
+ * CPU排班法則相關資訊(CPU scheduling information):行程的優先順序(Priorities)、排班佇列(scheduling queue)指標以及其他的排班參數  
+ * 記憶體管理資訊(Memory-management information):分配給行程的記憶體   
+ * 帳號資訊(Accouting information):CPU和實際時間的使用數量、時限、帳號工作或行程號碼  
+ * 輸出入狀態資訊(I/O status information):配置給行程的輸出入裝置，開啟檔案的串列
+![行程控制表PCB](https://github.com/OohelloworldoO/Note/blob/main/pictures/PCB.png)  
+
