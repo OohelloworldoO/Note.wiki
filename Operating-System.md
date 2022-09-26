@@ -464,3 +464,7 @@ KGDB(Linux的)和WinDBG中(Windows)中有一些這樣的OS的調試器
  * 行程堆疊(stack):存放暫用資料(副程式的參數、返回位址、及暫時性變數)  
  * 資料區間(data section):包含全域變數(global variables)  
  * 堆積(heap):堆積就是在行程執行期間動態配置的記憶體  
+![行程記憶結構](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E8%A1%8C%E7%A8%8B%E8%A8%98%E6%86%B6%E9%AB%94%E7%B5%90%E6%A7%8B.png)  
+
+## 3.1.2行程狀態(Process State)  
+一個行程的生命期可以劃分為一組狀態，
