@@ -590,3 +590,16 @@ KGDB(Linux的)和WinDBG中(Windows)中有一些這樣的OS的調試器
  * Long-term Scheduler(Job Scheduler):從Spooled(行程池)中選出行程並且將他們載入記憶體內以便執行  
  * 中間排班程式(Medium-term Scheduler):背後的最主要觀念就是有時可以將行程從記憶體中有效地移開(並且從對CPU的競爭中移開)、並減低多元城市規劃的程度(Multiprogramming)  
 ![加入中程排班的佇列圖](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E5%8A%A0%E5%85%A5%E4%B8%AD%E7%A8%8B%E6%8E%92%E7%8F%AD%E7%9A%84%E4%BD%87%E5%88%97%E5%9C%96.jpg)  
+#### 3.2.3內容轉換(Context Switch)  
+轉換CPU至另一項行程時必須將就行程的狀態儲存(State Save)起來，然後再載入新行程的儲存狀態(還原狀態:State Restore)，這項任務稱為內容轉換(Context Switch)  
+
+### 3.3行程的操作(Operations on Processes)  
+系統中的各個行程可以並行(Concurrently)地執行，而且也要能動態地產生或刪除。  
+OS必須提供行程產生和結束的功能  
+
+#### 3.3.1行程的產生(Process Creation)  
+一個行程的執行期間，可以利用產生行程的系統呼叫來產生數個新的行程  
+原先的行程就叫做富行程(Parent Process)，而新的行程則叫做子行程(Children Process)  
+每一個新產生的行程可以再產生其他的行程，這可以形成一幅行程樹(Tree of Processes)  
+![典型的Solaris系統的行程樹](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E5%85%B8%E5%9E%8B%E7%9A%84Solaris%E7%B3%BB%E7%B5%B1%E7%9A%84%E8%A1%8C%E7%A8%8B%E6%A8%B9.jpg)  
+![行程產生](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E8%A1%8C%E7%A8%8B%E7%94%A2%E7%94%9F.jpg)  
