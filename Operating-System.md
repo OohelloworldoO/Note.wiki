@@ -584,3 +584,9 @@ KGDB(Linux的)和WinDBG中(Windows)中有一些這樣的OS的調試器
  * 行程可產生出一個新的子行程並等待後者的結束  
  * 行程可強行地移除CPU(如用中斷的結果一樣)，然後放回就緒佇列中  
 ![行程排班的佇列圖表示](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E8%A1%8C%E7%A8%8B%E6%8E%92%E7%8F%AD%E7%9A%84%E4%BD%87%E5%88%97%E5%9C%96%E8%A1%A8%E7%A4%BA.jpg)  
+
+#### 3.2.2排班程式(Schedulers)  
+ * Short-term Scheduler(or CPU Scheduler):從記憶體中選出一個已經準備就緒的行程，並且將CPU分配給他  
+ * Long-term Scheduler(Job Scheduler):從Spooled(行程池)中選出行程並且將他們載入記憶體內以便執行  
+ * 中間排班程式(Medium-term Scheduler):背後的最主要觀念就是有時可以將行程從記憶體中有效地移開(並且從對CPU的競爭中移開)、並減低多元城市規劃的程度(Multiprogramming)  
+![加入中程排班的佇列圖](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E5%8A%A0%E5%85%A5%E4%B8%AD%E7%A8%8B%E6%8E%92%E7%8F%AD%E7%9A%84%E4%BD%87%E5%88%97%E5%9C%96.jpg)  
