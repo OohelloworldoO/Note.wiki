@@ -614,4 +614,44 @@ OS必須提供行程產生和結束的功能
 
 ### 3.4行程間通訊(Interprocess Communication)   
 合作行程(Cooperation Process):  
- * 資訊共享(Information sharing):
+ * 資訊共享(Information sharing):數個使用者可能對相同的一項資訊(例如:公用檔案)有興趣，因此需提供一個環境允許使用者能同時使用這些資源  
+ * 加速運算(Computation Speedup):如果希望某一特定工作執行快一點，則可以分成一些工作，每一個子工作都可以和其他子工作平行地執行  
+ * 模組化(Modularity):以模組的方式來建立系統，把系統功能分配到數個行程  
+ * 方便性(Convenience):即使是單一使用者也可能同時執行數項工作  
+![](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E8%A1%8C%E7%A8%8B%E9%96%93%E9%80%9A%E8%A8%8A.jpg)  
+
+#### 3.4.2訊息傳遞系統(Message-Passing System)  
+訊息傳遞提供行程互相溝通和彼此同步而不需要共享相同的位址空間  
+訊息傳遞設施提供至少兩種操作:send(訊息)、receive(訊息)  
+通訊鏈操作方法(send/receive):  
+ * 直接或間接聯繫(Direct or indirect Communication)  
+ * 同步或非同步聯繫(Synchronous or Asynchronous Communication)  
+ * 自動獲明確的緩衝作用(Automatic or Explicit Buffering)  
+
+#### 3.4.2.1命名(naming)  
+直接聯繫(Direct Communication)方法中，每一個要傳送或接收訊息的行程必須先確定聯繫接收者或傳送者的名稱  
+N在這個體系之中，send/receive的基本運算定義:  
+ * send(P, message)傳送一個訊息(message)至行程P  
+ * receive(Q, message)自行程Q接收一個訊息(message)  
+
+間接式聯繫(Indirect Communication)之中，需藉著信箱(mailbox，也叫做port)來傳送語接收訊息，這種send/receive 的基本運算定義:  
+ * send(A, message)將訊息(message)傳送至信箱A  
+ * receive(A, message)自信箱A接收一個訊息(message)  
+
+#### 3.4.2.2同步化(Synchronization)  
+訊息傳遞可以是等待(Blocking)也稱為同步(Synchronous)  
+ * 等待傳送(Block Send):傳送行程等待著，直到接收行程或信箱接收訊息  
+ * 等待接收(Blocking Receive):接收者等待，直到有效訊息出現  
+
+非等待(Nonblocking)也稱為非同步(Asynchronous)  
+ * 非等待傳送(Nonblocking Send):傳送行程送出訊息及重新操作  
+ * 非等待接收(Nonblocking Receive):接收者收到有效訊息或無效資料  
+
+#### 3.4.2.3緩衝器(Buffering)  
+不論是直接或間接聯繫，經由通訊行程交換的訊息是放在一個暫時的佇列(Temporary Queue)  
+基本上，有三種製作這種佇列的方式:  
+ * 零容量(Zero Capacity):佇列的最長長度為0，因此鏈(Link)中將不含有任何等候的訊息  
+ * 有限的容量(Bounded Capacity):佇列具有有限長度N；因此最多有N個訊息存於其中  
+ * 無限制的容量(Unbounded Capacity):佇列具有無限長度的潛力；因此任何訊息能在佇列中等候，傳送者不阻塞，而且傳送者也不需等候  
+
+
