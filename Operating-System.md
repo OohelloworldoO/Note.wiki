@@ -579,4 +579,8 @@ KGDB(Linux的)和WinDBG中(Windows)中有一些這樣的OS的調試器
 行程進入系統時，是放在工作佇列(job queue)之中，此柱列是由系統中所有的行程所組成。  
 位於主記憶體中且就緒等待執行的行程是保存在一個所謂就緒佇列(Ready aueue)的串列。這個佇列一般都是用鏈接串列的方式儲存。在就緒佇列前端保存著指向這個串列的第一個和最後一個PCB的指標  
 ![就緒佇列](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E5%B0%B1%E7%B7%92%E4%BD%87%E5%88%97%E5%8F%8A%E5%90%84%E9%A1%9EIO%E8%A3%9D%E7%BD%AE%E4%BD%87%E5%88%97.jpg)  
-
+一個新的行程最初是置於就緒佇列中。就一直在就緒佇列中等待，直到選來執行。一旦這個行程配置CPU並且進行執行則會有若干事件之一可能發生:  
+ * 行程可發出I/O要求，然後置於一個I/O佇列中  
+ * 行程可產生出一個新的子行程並等待後者的結束  
+ * 行程可強行地移除CPU(如用中斷的結果一樣)，然後放回就緒佇列中  
+![行程排班的佇列圖表示](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E8%A1%8C%E7%A8%8B%E6%8E%92%E7%8F%AD%E7%9A%84%E4%BD%87%E5%88%97%E5%9C%96%E8%A1%A8%E7%A4%BA.jpg)  
