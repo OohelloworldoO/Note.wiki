@@ -570,5 +570,13 @@ KGDB(Linux的)和WinDBG中(Windows)中有一些這樣的OS的調試器
  * 多層次反饋隊列演算法  
  * 多處理器演算法  
 
-### 3.2行程排班(Process 
+### 3.2行程排班(Process Scheduler)  
+多元程式規劃系統(Multiprogrammering)的主要目的，是隨時有一個行程在執行，藉以提高CPU的使用率。  
+分時系統(Time Sharing)的目的是將CPU在不同行程之間不斷地轉換，以便讓使用者可以在自己的行程執行時與他交談  
+為了達到這個目的，行程排班(Sheduler)為CPU上直行程是選擇一個可用的行程  
+
+#### 3.2.1排班佇列(Scheduling Queues)  
+行程進入系統時，是放在工作佇列(job queue)之中，此柱列是由系統中所有的行程所組成。  
+位於主記憶體中且就緒等待執行的行程是保存在一個所謂就緒佇列(Ready aueue)的串列。這個佇列一般都是用鏈接串列的方式儲存。在就緒佇列前端保存著指向這個串列的第一個和最後一個PCB的指標  
+![就緒佇列](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E5%B0%B1%E7%B7%92%E4%BD%87%E5%88%97%E5%8F%8A%E5%90%84%E9%A1%9EIO%E8%A3%9D%E7%BD%AE%E4%BD%87%E5%88%97.jpg)  
 
