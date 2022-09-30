@@ -603,3 +603,15 @@ OS必須提供行程產生和結束的功能
 每一個新產生的行程可以再產生其他的行程，這可以形成一幅行程樹(Tree of Processes)  
 ![典型的Solaris系統的行程樹](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E5%85%B8%E5%9E%8B%E7%9A%84Solaris%E7%B3%BB%E7%B5%B1%E7%9A%84%E8%A1%8C%E7%A8%8B%E6%A8%B9.jpg)  
 ![行程產生](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E8%A1%8C%E7%A8%8B%E7%94%A2%E7%94%9F.jpg)  
+
+#### 3.3.2行程的結束(Processes Termination)  
+一個行程在執行完最後一個敘述(Statement)，以及使用系統呼叫exit()要求OS將自己刪除時結束  
+這個行程的所有資源(包括記憶體、虛擬記憶體、開啟檔案，以及IO緩衝區)都由OS收回  
+一個父行程可以基於若干理由將子行程中止:  
+ * 子行程已經使用超過配置的資源數量  
+ * 指派給子行程的工作已經不再需要  
+ * 父行程結束，而OS不允許子行程在父行程結束之後繼續進行  
+
+### 3.4行程間通訊(Interprocess Communication)   
+合作行程(Cooperation Process):  
+ * 資訊共享(Information sharing):
