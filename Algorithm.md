@@ -369,7 +369,8 @@ print(random.randint(0, 10))
 '''
 
 ```
-
+[參考資料: python random隨機亂數小百科](https://icoding.com.tw/articles/python-tutorial-random-module-1.php)  
+[參考資料: python random隨機亂數小百科](https://icoding.com.tw/articles/python-tutorial-random-module-1.php](https://shengyu7697.github.io/python-generate-non-repeating-random-numbers/)   
 
 ## 迭代法  
  * 1.在電腦科學中，迭代是程式中隊一組指令(或一定步驟)的重複
