@@ -371,7 +371,11 @@ print(random.randint(0, 10))
 ```
 [參考資料: python random隨機亂數小百科](https://icoding.com.tw/articles/python-tutorial-random-module-1.php)  
 [參考資料: python 產生random隨機不重複list](https://shengyu7697.github.io/python-generate-non-repeating-random-numbers/)  
-## 迭代法  
+
+
+
+## 迭代法(iterator)    
+
  * 1.在電腦科學中，迭代是程式中隊一組指令(或一定步驟)的重複
  * 2.既可以被用作通用的術語(與"重複"同義)，也可以$來描述一種特定形式的具有可變狀態的重複  
 在第一種意義下，遞迴是迭代的一個例子，但是通常使用一種遞迴式的表達。比如用 ""0!=1"" ， ""n!=n*(n-1)!"" 來表示階乘。而迭代通常不是這樣寫的。  
@@ -406,3 +410,6 @@ while (L + 1 < R) /* 區間中包含整點 */
 根據f(M)與y的關係執行 L = M 或 R = M，進入下一輪迴圈
 ```
 [參考資料:迭代 維基百科](https://zh.wikipedia.org/wiki/%E8%BF%AD%E4%BB%A3)
+
+
+## 蒙地卡羅(Monte Carlo method)  
