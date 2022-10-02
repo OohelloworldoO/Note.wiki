@@ -276,6 +276,72 @@ e.g:
 [Complxity : Asymptotic Notation](http://alrightchiu.github.io/SecondRound/complexityasymptotic-notationjian-jin-fu-hao.html)   
 
 
+## 隨機亂數  
+### radom.random():產生小於1的隨機浮點數資料 ""0 <= X < 1""  
+```
+import random
+print(random.random())
+
+'''
+輸出結果 (執行三次)
+
+0.18350339476046051
+0.4674897310375111
+0.5585431915102029
+'''
+
+```
+
+### radom.uniform(a,b):產生指定範圍內的隨機浮點數資料 ""a <= x < b"" a和b都必須指派  
+```
+import random
+print(random.uniform(1, 10))
+
+'''
+輸出結果 (執行三次)
+
+2.8203248171797264
+3.405248506420963
+6.5461023522311215
+'''
+
+```
+### random.randrange(stop):產生0~stio內的隨機整數 ""0 <= x < stop""  
+### random.randrange(start, stop,[step])產生指定範圍內的隨機整數 ""start <= x <stop""  
+
+從0到10中隨機產生一筆整數資料  
+```
+import random
+print(random.randrange(11))
+
+'''
+輸出結果 (執行三次)
+
+0
+2
+9
+'''
+
+```
+
+
+從10到50中隨機產生一筆整數資料:  
+```
+import random
+print(random.randrange(10, 51))
+
+'''
+輸出結果 (執行三次)
+
+25
+47
+21
+'''
+
+```
+
+
+
 ## 迭代法  
  * 1.在電腦科學中，迭代是程式中隊一組指令(或一定步驟)的重複
  * 2.既可以被用作通用的術語(與"重複"同義)，也可以$來描述一種特定形式的具有可變狀態的重複  
