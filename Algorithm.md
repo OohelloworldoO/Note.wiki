@@ -339,7 +339,36 @@ print(random.randrange(10, 51))
 '''
 
 ```
+從10到50中隨機產生一筆5倍數的整數資料  
+```
+import random
+print(random.randrange(10, 51, 5))
 
+'''
+輸出結果 (執行三次)
+
+25
+35
+15
+'''
+
+```  
+
+### random.randint(start, stop) 產生範圍內的隨機整數資料 ""start <= x <= stop""  
+從0到10中隨機產生一筆整數資料  
+```
+import random
+print(random.randint(0, 10))
+
+'''
+輸出結果 (執行三次)
+
+0
+6
+7
+'''
+
+```
 
 
 ## 迭代法  
