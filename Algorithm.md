@@ -276,7 +276,7 @@ e.g:
 [Complxity : Asymptotic Notation](http://alrightchiu.github.io/SecondRound/complexityasymptotic-notationjian-jin-fu-hao.html)   
 
 
-#### 迭代法  
+## 迭代法  
  * 1.在電腦科學中，迭代是程式中隊一組指令(或一定步驟)的重複
  * 2.既可以被用作通用的術語(與"重複"同義)，也可以$來描述一種特定形式的具有可變狀態的重複  
 在第一種意義下，遞迴是迭代的一個例子，但是通常使用一種遞迴式的表達。比如用 ""0!=1"" ， ""n!=n*(n-1)!"" 來表示階乘。而迭代通常不是這樣寫的。  
