@@ -8,7 +8,7 @@
 
 
 ## 時間複雜度(Time Complexity)
-```
+```  
 x=x+1;
 ```
 ``執行次數: 1`` 
@@ -310,4 +310,4 @@ while (L + 1 < R) /* 區間中包含整點 */
 若f(M)等於y，登出迴圈
 根據f(M)與y的關係執行 L = M 或 R = M，進入下一輪迴圈
 ```
-[參考資料:維基百科](https://zh.wikipedia.org/wiki/%E8%BF%AD%E4%BB%A3)
+[參考資料:迭代 維基百科](https://zh.wikipedia.org/wiki/%E8%BF%AD%E4%BB%A3)
