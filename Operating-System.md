@@ -709,6 +709,9 @@ Process也是OS分配資源的最小單位，可以從OS得到如CPU Time、Memo
  * 任務的並行(Task Parallelism):分布執行緒在核心中，每個執行緒具有獨特的運作  
 
 #### 並發與並行  
-
+ * 1.並發執行在單核心系統  
+![並發執行在單核心系統](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E4%B8%A6%E7%99%BC%E5%9F%B7%E8%A1%8C%E5%9C%A8%E5%96%AE%E6%A0%B8%E5%BF%83%E7%B3%BB%E7%B5%B1.jpg)   
+ * 2.並發執行在多核心系統  
+![並發執行在多核心系統](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E4%B8%A6%E7%99%BC%E5%9F%B7%E8%A1%8C%E5%9C%A8%E5%A4%9A%E6%A0%B8%E5%BF%83%E7%B3%BB%E7%B5%B1.jpg)   
 
 
