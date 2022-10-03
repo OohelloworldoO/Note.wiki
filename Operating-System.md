@@ -670,3 +670,8 @@ N在這個體系之中，send/receive的基本運算定義:
 ### 多執行緒服務架構  
 ![多執行緒服務架構](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E5%A4%9A%E5%9F%B7%E8%A1%8C%E7%B7%92%E6%9C%8D%E5%8B%99%E6%9E%B6%E6%A7%8B.jpg)  
 
+### 3.益處(Benefits)  
+ * 1.響應度高(Responsiveness):一個多線程的應用在執行中，即使其中的某個線程堵塞，其他的線程還可以繼續執行，從而提高響應速度  
+ * 2.資源供想(Resource Sharing):同一進程的多個線程共享該進程的內存等資源  
+ * 3.經濟性(Economy):創建和切換線程的開銷要低於進程  
+
