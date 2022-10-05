@@ -656,7 +656,8 @@ N在這個體系之中，send/receive的基本運算定義:
 ---
 [有關Process間溝通](https://chentsungyu.github.io/2020/06/07/OS/%5BOS%5D%20%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E7%AD%86%E8%A8%98-Process%E9%96%93%E7%9A%84%E6%BA%9D%E9%80%9A/)    
 [其他參考:資料](https://hackmd.io/@YiZjennnnn/OS_Note/https%3A%2F%2Fhackmd.io%2F%40YiZjennnnn%2Fipc_interprocess_communication?type=book)  
-[about IPC(Interprocess Communication)](https://www.youtube.com/watch?v=dJuYKfR8vec&ab_channel=NesoAcademy)  
+[IPC(Interprocess Communication) shared memory](https://www.youtube.com/watch?v=dJuYKfR8vec&ab_channel=NesoAcademy)  
+[IPC Message Passing](https://www.youtube.com/watch?v=S3mS8MR7bUY&ab_channel=NesoAcademy)  
 
 ## 多執行緒(Multi-thread)  
 ### 4.1概述  
