@@ -652,9 +652,10 @@ N在這個體系之中，send/receive的基本運算定義:
 基本上，有三種製作這種佇列的方式:  
  * 零容量(Zero Capacity):佇列的最長長度為0，因此鏈(Link)中將不含有任何等候的訊息  
  * 有限的容量(Bounded Capacity):佇列具有有限長度N；因此最多有N個訊息存於其中  
- * 無限制的容量(Unbounded Capacity):佇列具有無限長度的潛力；因此任何訊息能在佇列中等候，傳送者不阻塞，而且傳送者也不需等候  
-[Process間溝通](https://chentsungyu.github.io/2020/06/07/OS/%5BOS%5D%20%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E7%AD%86%E8%A8%98-Process%E9%96%93%E7%9A%84%E6%BA%9D%E9%80%9A/)    
-[其他參考:](https://hackmd.io/@YiZjennnnn/OS_Note/https%3A%2F%2Fhackmd.io%2F%40YiZjennnnn%2Fipc_interprocess_communication?type=book)  
+ * 無限制的容量(Unbounded Capacity):佇列具有無限長度的潛力；因此任何訊息能在佇列中等候，傳送者不阻塞，而且傳送者也不需等候    
+---
+[有關Process間溝通](https://chentsungyu.github.io/2020/06/07/OS/%5BOS%5D%20%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1%E7%AD%86%E8%A8%98-Process%E9%96%93%E7%9A%84%E6%BA%9D%E9%80%9A/)    
+[其他參考:資料](https://hackmd.io/@YiZjennnnn/OS_Note/https%3A%2F%2Fhackmd.io%2F%40YiZjennnnn%2Fipc_interprocess_communication?type=book)  
 [about IPC(Interprocess Communication)](https://www.youtube.com/watch?v=dJuYKfR8vec&ab_channel=NesoAcademy)  
 
 ## 多執行緒(Multi-thread)  
