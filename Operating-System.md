@@ -720,4 +720,24 @@ Process也是OS分配資源的最小單位，可以從OS得到如CPU Time、Memo
 ![並發執行在多核心系統](https://github.com/OohelloworldoO/Note/blob/main/pictures/%E4%B8%A6%E7%99%BC%E5%9F%B7%E8%A1%8C%E5%9C%A8%E5%A4%9A%E6%A0%B8%E5%BF%83%E7%B3%BB%E7%B5%B1.jpg)   
 
 #### 3.單執行緒排成(Single-threadedprocess)及多執行緒排程(Multithreadedprocess)  
-![](https://github.com/OohelloworldoO/Note/blob/main/pictures/Single-threadedprocess%20and%20Multithreadedprocess.jpg)  
+![](https://github.com/OohelloworldoO/Note/blob/main/pictures/Single-threadedprocess%20and%20Multithreadedprocess.jpg)   
+
+#### 4.阿達爾定律(Amdahl's law)  
+ * 1.並行化之後的效率提升:用併行前的執行速度和併行後的執行速度之筆來表示  
+ * 2.S是串行部分  
+ * 3.N是程式核心  
+![Amdah's law](https://github.com/OohelloworldoO/Note/blob/main/pictures/Amdah's%20law.jpg)  
+ * 4.如果程式是75%平行/25%串行，從1核心到2核心，那麼加速度(speedup)為1.6  
+ * 5.當N趨近於無窮，則speedup接近於1/S  
+
+#### 5.用戶執行緒(User Threads)和內核執行緒(Kernal Threads)  
+ * 1.用戶執行緒:由用戶執行緒庫進行管理  
+ * 2.三個主要用戶執行緒:POSIX Pthreads、Windows執行緒、Java執行緒  
+ * 3.內核執行緒:由內核支持  
+ * 4.內核執行緒的例子:Windows、Solaris、Linux、Tru64 UNIX、Mas OS X   
+
+
+### 4.3多執行緒模型(Mutithreading Models)  
+#### 4.3.1 多對一(Many-to-one)  
+許多到一個模型的實現(許多用戶線程到一個內核線程)
+
