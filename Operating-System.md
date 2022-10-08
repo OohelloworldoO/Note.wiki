@@ -766,4 +766,16 @@ Process也是OS分配資源的最小單位，可以從OS得到如CPU Time、Memo
 在Java上的Solaris操作環境是Java上的MT操作系統的地一個多到多的商業實現  
 ![many-to-many](https://github.com/OohelloworldoO/Note/blob/main/pictures/Java%20Application%20many-to-many.gif)  
 
+### 4.4 多執行緒庫(Thread Libraries)  
+多執行緒庫是專門為程是設計師提供創建和管理執行緒的API。  
+主要有兩種方法來實作多執行緒庫  
+ * 1.使用在空間者(User space)  
+ * 2.OS直接支持核心階層(Kernel-level)的多執行緒庫  
+第一種方法是在使用者空間(User space)中提供一個不需要核(Kernel)支持的多執行緒庫，裡面所有的代碼和數據都存在於使用者空間中，使用此執行緒庫中的函數只是調用了使用者空間中的一個區域函數(Local function)，而不是由OS調用  
 
+第二種方法則是執行一個OS直接支持的核心階層(Kernel-level)的多執行緒庫，裡面的代碼和數據都存於核心空間(Kernel space)中。使用此執行緒庫裡面的函數通常是由OS調用  
+
+目前主要使用的三種多執行緒庫為:  
+ * POSIX Pthreads   
+ * Win32 threads  
+ * Java threads  
