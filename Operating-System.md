@@ -739,5 +739,31 @@ Process也是OS分配資源的最小單位，可以從OS得到如CPU Time、Memo
 
 ### 4.3多執行緒模型(Mutithreading Models)  
 #### 4.3.1 多對一(Many-to-one)  
-許多到一個模型的實現(許多用戶線程到一個內核線程)
+許多到一個模型的實現(許多用戶線程到一個內核線程)允許應用程序創建任意數量可以並發執行在一個多到一(用戶級線程)執行，所有線程的活動僅限於用戶空間。    
+此外只有一個線程時可以訪問內核，所以只有一個調度實體是已知的操作系統。  
+因此這種多線程模型提供有限的並發性和不利用多處理器。在solaris系統上的Java線程實施初期是多到一    
+![Java application](https://github.com/OohelloworldoO/Note/blob/main/pictures/Java%20Application.gif)  
+
+#### 4.3.2 一對一(one-to-one)  
+一對一模型(一個用戶線程一內核線程)是真實的多線程的最早的實現中。
+在這個實現中，由應用程序創建的每個用戶級線程，被稱為內核，並且所有線程可以同時訪問內核。  
+這種模式的主要問題是，他將會限制使用者要小心，節儉與線程  
+因為每個額外的線程增加了更多的"權重"的過程  
+因此，這種模式的許多實現，如Windows NT 和 OS/2 線程包，支持限制系統中的線程的數量  
+![one to one](https://github.com/OohelloworldoO/Note/blob/main/pictures/Java%20Application%20one-to-one.gif)  
+
+#### 4.3.3 多對多(Many-to-Many)  
+許多一對多摩市(許多用戶級線程多內核級線程)避免了許多的單對單模型的侷限性  
+同時擴展的多線程能力更進一步。許多一對多的模型也稱為雙級車型  
+同時減少每個線程的成本和重量，減少編程工作量。  
+在許多一對多的模型，一個程序作為是合適的不會使
+進程過重負擔，或有盡可能多的線程。  
+在這個模型中，一個用戶級線程庫提供以上內核線程用戶級線程的複雜調度  
+內核只需要管理當前活動的線程  
+一個many-to-many的實現在用戶級別上降低了編程的工作量  
+因為他升降機上，可以在應用程序中有效地使用線程數限制  
+一個many-to-many的多線程實現從而提供了一個標準接口，一個簡單的編程模型，並為每個進程獲得最佳性能。  
+在Java上的Solaris操作環境是Java上的MT操作系統的地一個多到多的商業實現  
+![many-to-many](https://github.com/OohelloworldoO/Note/blob/main/pictures/Java%20Application%20many-to-many.gif)  
+
 
