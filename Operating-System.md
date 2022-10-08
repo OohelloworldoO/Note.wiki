@@ -778,4 +778,6 @@ Process也是OS分配資源的最小單位，可以從OS得到如CPU Time、Memo
 目前主要使用的三種多執行緒庫為:  
  * POSIX Pthreads   
  * Win32 threads  
- * Java threads  
+ * Java threads   
+
+### 4.5 執行緒的含意(Implicit Threading)  
