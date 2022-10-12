@@ -833,10 +833,11 @@ signals是UNIX系統中通知特別事件發生
 2.延遲取消(deferred cancellation)  
 執行緒週期性的檢查是否取消  
 
-|Name |State |type|
+|Mode |State |type|
 |-----|--------|--------|
-|Off |Disable |
+|Off |Disable |  |
 |Deferred |Enable |Deferred |
 |Asynchronous |Enable |Asynchronous  |
+
 預設是deferred cancellation  
 
