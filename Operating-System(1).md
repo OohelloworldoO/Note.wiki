@@ -834,6 +834,7 @@ signals是UNIX系統中通知特別事件發生
 執行緒週期性的檢查是否取消  
 
 |Name |State |type|
+|-----|--------|--------|
 |Off |Disable |
 |Deferred |Enable |Deferred |
 |Asynchronous |Enable |Asynchronous  |
