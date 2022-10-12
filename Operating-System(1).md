@@ -798,3 +798,38 @@ OpenMP是一個跨平台的多執行緒實現，主執行緒(順序的執行指�
  * Grand Central Dispatch  
 Grand Central Dispatch簡稱(GCD)是蘋果公司開發的技術，以優化的應用程式支持多核心處理器和其他的對稱多處理系統的系統。  
 這建立在任務並行執行的線程池模式的基礎上的。他首次發布在Mac OS X 10.6，IOS 4及以上也可用  
+
+優點:  
+ * 1.比較快去service a request  
+ * 2.允許在application(s)的n個threads被約束size  
+ * 3.分開的task  
+ * 4.工作可以被規畫或設定優先權  
+
+### 4.6 執行緒的問題(Threading Issues)  
+#### 4.6.1 fork()與exec()系統呼叫  
+exec()可重新載入可執行檔  
+把可執行檔的機器碼搬進程序的記憶體  
+然後呼叫可執行檔之中的main函式  
+fork()建立一個子程序  
+完整的複製一份程序  
+正本的fork函式會回傳副本的PID  
+副本的fork回傳值是0  
+
+#### 4.6.2 訊號處理  
+signals是UNIX系統中通知特別事件發生  
+被特殊事件產生  
+被傳遞給process  
+如果被傳遞，就要被處理(default signal handler user-defined signal handler)  
+選項:  
+ * 傳給有允許的(signal applies)  
+ * 傳給每一個  
+ * 傳給確定的  
+ * 指定一個thread來接收所有signals  
+
+#### 4.6.3執行緒取消  
+1.非同步取消(asynchronous cancellation)  
+立即結束執行緒  
+
+2.延遲取消(deferred cancellation)  
+執行緒週期性的檢查是否取消  
+
