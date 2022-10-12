@@ -839,5 +839,21 @@ signals是UNIX系統中通知特別事件發生
 |Deferred |Enable |Deferred |
 |Asynchronous |Enable |Asynchronous  |
 
+pthread可以設定要使用哪種cancellation points  
 預設是deferred cancellation  
+
+#### 4.6.4執行緒的本機儲存  
+讓指定多個執行緒中的每個執行緒來配置位置  
+以儲存執行緒特定資料(using thread pool)  
+
+#### 4.6.5排程活動  
+LWP -lightweight process process 
+是介於user thread和kernal thread之間的資料結構  
+提供一個虛擬處理器讓application執行排班  
+需要幾個LWP由  
+CPU-bound application  
+I/O-intensive application 決定  
+向上呼叫到kernal to the thread library 來執行  
+
+### 4.7 OS的例子(Operating System Example)  
 
