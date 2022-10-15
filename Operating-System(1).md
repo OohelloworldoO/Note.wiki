@@ -856,4 +856,9 @@ I/O-intensive application 決定
 向上呼叫到kernal to the thread library 來執行  
 
 ### 4.7 OS的例子(Operating System Example)  
+#### Windows XP執行緒  
+Windows XP應用程式 以一個個別的行程執行，其中每一個行程可能包含一個或多個執行緒。  
+Windows XP所使用的模式是一對一，其中每一個使用者層次的執行緒對應到一個相關的核心執行緒。  
+而視窗也提供了fiber程式庫的支援，此程式庫提供了多對多模式的功能。藉著使用執行緒的程式庫，屬於一個行程的每一個執行緒可以存取此行程虛擬位置空間  
+
 
