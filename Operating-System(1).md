@@ -933,6 +933,10 @@ scheduling的時間點:
 switching context(register和program counter內容的交換)  
 switching to user mode  
 把控制權交到user program原來的program counter所指定的位置執行  
-context switch會產生dispatch latency  
+context switch會產生dispatch latency(把process停掉，儲存，控制權交給另一個process，再把原資料load回去，在開始執行，中間的過程所需要的時間)  
 
+### Scheduling的標準  
+CPU utilization-讓CPU盡量保持忙碌  
+Throughput-在單位時間之內能夠完成的工作量  
+Turnaround-對每一個process，從他進入到完成所需要花費的時間，越短越好  
 
