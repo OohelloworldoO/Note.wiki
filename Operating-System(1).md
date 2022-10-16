@@ -659,7 +659,7 @@ N在這個體系之中，send/receive的基本運算定義:
 [IPC(Interprocess Communication) shared memory](https://www.youtube.com/watch?v=dJuYKfR8vec&ab_channel=NesoAcademy)  
 [IPC Message Passing](https://www.youtube.com/watch?v=S3mS8MR7bUY&ab_channel=NesoAcademy)  
 
-## 多執行緒(Multi-thread)  
+## 4.多執行緒(Multi-thread)  
 ### 4.1概述  
 ### 進程(Process)複習  
 Process進程是被執行且被載入記憶體的program。  
@@ -890,7 +890,7 @@ Linux提供一個fork()系統呼叫，他擁有傳統的複製行程功能。Lin
 此種類型便是Linux的產生執行緒，因為父任務與子任務共享大部分資源。  
 反之，如果clone()載入時，沒有發生共用，結果與系統呼叫fork()所提供的功能類似  
 
-## 行程排班/排程(Process Scheduling)  
+## 5.行程排班/排程(Process Scheduling)  
 ### 一:Linux排程的四大要素:  
  * 1.一段供過程執行的程序，該程序可以被多個排程執行  
  * 2.獨立的內核堆疊  
