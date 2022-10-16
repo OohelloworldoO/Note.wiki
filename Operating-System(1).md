@@ -912,6 +912,27 @@ Linux提供一個fork()系統呼叫，他擁有傳統的複製行程功能。Lin
  * 2.等待對列:Linux系統也為處於睡眠態的排程組建了一個隊列  
 
 ### Scheduling的基本概念  
-CPU Scheduling的目的:讓CPU的效能在multiprogramming的環境下提高CPU-I/O burst輪流循環  
+CPU Scheduling的目的:讓CPU的效能在multiprogramming的環境下提高   
+CPU-I/O burst輪流循環   
+![burst duration](https://github.com/OohelloworldoO/Note/blob/main/pictures/burst%20duration.jpg)  
+橫軸:CPU週期，縱軸:頻率  
+
+### CPU Scheduler  
+主要是指Short-term scheduler  
+scheduling的時間點:  
+ * 1.running 到 waiting  
+ * 2.running 到 ready  
+ * 3.waiting 到 ready  
+ * 4.何時結束  
+其中1和4是要讓他做完成，不能中斷  
+其他2和3是可以被中斷的，但是要小心1是否有用到shared data、2是不是在kernel mode、3是否能接受interrupts  
+
+### Dispatcher  
+(真正在做context switch的部分、真正把CPU控制器權交給scheduler選定的process)  
+包括:  
+switching context(register和program counter內容的交換)  
+switching to user mode  
+把控制權交到user program原來的program counter所指定的位置執行  
+context switch會產生dispatch latency  
 
 
