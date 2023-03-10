@@ -3,6 +3,7 @@ https只能下載不能上傳
 下載:git clone + 網址  
 
 #### 回推:  
+git init 創建目錄
 git status 會看到那些檔案被修改、新增  
 git add +檔案名稱 或是 *.py    
 git commit -m "填寫版本資訊"  --備註      
