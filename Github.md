@@ -5,7 +5,7 @@ https只能下載不能上傳
 #### 回推:  
 git init 創建目錄
 git status 會看到那些檔案被修改、新增  
-git add +檔案名稱 或是 *.py    
+git add +檔案名稱/*.檔案格式/ .(表示全部檔案)     
 git commit -m "填寫版本資訊"  --備註      
 git branch / git checkout 看現在的分支  
 git push origin +現在的分支       
