@@ -23,7 +23,7 @@ a|b => a為b的因數
 #### 輾轉相除法:  
 
 #### 費馬小定理:  
-p
+![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/%E8%B2%BB%E9%A6%AC%E5%B0%8F%E5%AE%9A%E7%90%86.png)   
 #### 尤拉定理:  
 
 #### 中國餘數定理:  
