@@ -21,7 +21,7 @@ a|b => a為b的因數
 #### 模指數: 
 ![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/%E6%A8%A1%E6%8C%87%E6%95%B8.png)   
 #### 輾轉相除法:  
-
+可用此求反元素  
 #### 費馬小定理:  
 ![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/%E8%B2%BB%E9%A6%AC%E5%B0%8F%E5%AE%9A%E7%90%86.png)   
 #### 尤拉定理:  
@@ -29,3 +29,6 @@ a|b => a為b的因數
 #### 中國餘數定理:  
 ![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/%E4%B8%AD%E5%9C%8B%E9%A4%98%E6%95%B8%E5%AE%9A%E7%90%862.png)   
 ![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/%E4%B8%AD%E5%9C%8B%E9%A4%98%E6%95%B8%E5%AE%9A%E7%90%86.png)   
+
+#### RSA:  
+
