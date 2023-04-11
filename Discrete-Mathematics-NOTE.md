@@ -18,5 +18,13 @@ a|b => a為b的因數
 2 = 4 div 2(商數)  
 1 = 4 mod 3(餘數)  
 
-####模指數: 
-![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/%E6%A8%A1%E6%8C%87%E6%95%B8.png) 
+#### 模指數: 
+![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/%E6%A8%A1%E6%8C%87%E6%95%B8.png)   
+#### 輾轉相除法:  
+
+#### 費馬小定理:  
+p
+#### 尤拉定理:  
+
+#### 中國餘數定理:  
+
