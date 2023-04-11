@@ -27,4 +27,5 @@ p
 #### 尤拉定理:  
 
 #### 中國餘數定理:  
-
+![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/%E4%B8%AD%E5%9C%8B%E9%A4%98%E6%95%B8%E5%AE%9A%E7%90%862.png)   
+![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/%E4%B8%AD%E5%9C%8B%E9%A4%98%E6%95%B8%E5%AE%9A%E7%90%86.png)   
