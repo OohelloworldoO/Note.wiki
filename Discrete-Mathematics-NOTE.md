@@ -19,4 +19,4 @@ a|b => a為b的因數
 1 = 4 mod 3(餘數)  
 
 ####模指數: 
-!()[https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/%E6%A8%A1%E6%8C%87%E6%95%B8.png] 
+![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/%E6%A8%A1%E6%8C%87%E6%95%B8.png) 
