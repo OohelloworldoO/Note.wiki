@@ -9,6 +9,14 @@ v=or
 ∩:交集  
 總和公式:  
 https://zh.wikipedia.org/zh-tw/%E6%B1%82%E5%92%8C%E7%AC%A6%E5%8F%B7
-### 第三章
+### 第三章  
+O 找一個x>k, f(x) <= C(g)  
 
-### 第四章
+
+### 第四章  
+a|b => a為b的因數  
+2 = 4 div 2(商數)  
+1 = 4 mod 3(餘數)  
+
+####模指數: 
+!()[https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/%E6%A8%A1%E6%8C%87%E6%95%B8.png] 
