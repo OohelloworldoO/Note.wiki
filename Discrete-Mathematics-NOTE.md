@@ -35,4 +35,7 @@ a|b => a為b的因數
 ![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/%E4%B8%AD%E5%9C%8B%E9%A4%98%E6%95%B8%E5%AE%9A%E7%90%86.png)   
 
 #### RSA:  
-
+![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/RSA%E5%8A%A0%E5%AF%86.png)   
+![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/RSA%E5%8A%A0%E5%AF%86%E4%BE%8B%E9%A1%8C.png)   
+![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/RSA%E8%A7%A3%E5%AF%86.png)   
+![](https://github.com/OohelloworldoO/Note/blob/main/dicrete%20math/RSA%E8%A7%A3%E5%AF%86%E4%BE%8B%E9%A1%8C.png)   
