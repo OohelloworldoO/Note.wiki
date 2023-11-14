@@ -22,8 +22,9 @@ git pull origin + 分支
   
 #### 設定git使用者名稱和信箱  
 * git config --global user.name "ur user name"  
-* git config --global user.email "ur user email"  
-** 查看設定  
+* git config --global user.email "ur user email" 
+ 
+#### 查看設定  
 * git config --list   
 
 [建立表格](https://hackmd.io/c/tutorials-tw/%2Fs%2Fhow-to-create-table-tw)  
