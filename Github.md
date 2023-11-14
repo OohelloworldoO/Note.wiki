@@ -20,8 +20,11 @@ git merge + 想要合併的專案分支
 #### 與遠端版本同步:  
 git pull origin + 分支  
   
-
-忘記的話看老師的影片 https://www.facebook.com/ccckmit/videos/781852066355844/?idorvanity=266037214366597   
+#### 設定git使用者名稱和信箱  
+* git config --global user.name "ur user name"  
+* git config --global user.email "ur user email"  
+** 查看設定  
+* git config --list   
 
 [建立表格](https://hackmd.io/c/tutorials-tw/%2Fs%2Fhow-to-create-table-tw)  
 ### git上的三種工作流程  
