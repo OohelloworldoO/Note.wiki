@@ -88,9 +88,11 @@ git stash list: 显示Git栈内的所有备份，可以利用这个列表来决�
 git stash clear: 清空Git栈。此时使用gitg等图形化工具会发现，原来stash的哪些节点都消失了。   
 
  * method 2: 放棄本地資料 直接覆蓋  
-<pre><code>
+<pre>
 1 git reset --hard
 2 git pull
 </code></pre>
 
-參考資料來源: https://medium.com/i-think-so-i-live/git%E4%B8%8A%E7%9A%84%E4%B8%89%E7%A8%AE%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-10f4f915167e  
+參考資料來源:  
+https://medium.com/i-think-so-i-live/git%E4%B8%8A%E7%9A%84%E4%B8%89%E7%A8%AE%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-10f4f915167e  
+https://www.cnblogs.com/nebie/p/10830838.html
