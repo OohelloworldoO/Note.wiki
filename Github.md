@@ -75,7 +75,7 @@ Please commit your changes or stash them before you merge.
  
  * method 1: Stash  
 
-<pre><code>
+<pre>
 1 git stash
 2 git commit
 3 git stash pop
