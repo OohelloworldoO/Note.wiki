@@ -96,4 +96,4 @@ Master分支是上線版本，而合併回Develop分支的目的，是因為可�
 
 參考資料來源:  
 https://medium.com/i-think-so-i-live/git%E4%B8%8A%E7%9A%84%E4%B8%89%E7%A8%AE%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B-10f4f915167e  
-https://www.cnblogs.com/nebie/p/10830838.html
+https://stackoverflow.com/questions/17404316/the-following-untracked-working-tree-files-would-be-overwritten-by-merge-but-i
