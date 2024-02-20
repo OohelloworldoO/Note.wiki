@@ -34,7 +34,7 @@ error: Your local changes to the following files would be overwritten by merge:
 Please commit your changes or stash them before you merge.  
 </code></pre>
  
- * method 1: when you want <pre>merge</code></pre>:  
+ * method 1: when you want merge:  
 
 <pre>
 git checkout -f donor-branch   # replace bothersome files with tracked versions
@@ -43,7 +43,7 @@ git merge donor-branch         # merge works
 </code></pre>
   
 
- * method 2: when you want to <pre>pull</code></pre>:  
+ * method 2: when you want to pull:  
 <pre>
 git fetch
 git checkout -f origin/mybranch   # replace bothersome files with tracked versions
