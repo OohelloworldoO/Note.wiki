@@ -2,7 +2,7 @@
 https只能下載不能上傳  
 下載:git clone + 網址  
 
-#### 回推:  
+### 回推:  
 git init 創建目錄
 git status 會看到那些檔案被修改、新增  
 git add +檔案名稱/*.檔案格式/ .(表示全部檔案)     
@@ -10,23 +10,24 @@ git commit -m "填寫版本資訊"  --備註
 git branch / git checkout 看現在的分支  
 git push origin +現在的分支       
 
-#### 新增/切換分支:  
+### 新增/切換分支:  
 git checkout -b +名稱  
  
-#### 合併專案:  
+### 合併專案:  
 在你要合併的專案下  
 git merge + 想要合併的專案分支    
 
-#### 與遠端版本同步:  
+### 與遠端版本同步:  
 git pull origin + 分支  
   
-#### 設定git使用者名稱和信箱  
+### 設定git使用者名稱和信箱  
 * git config --global user.name "ur user name"  
 * git config --global user.email "ur user email" 
  
-#### 查看設定  
-* git config --list   
-#### git pull error  
+### 查看設定  
+* git config --list 
+  
+### git pull error  
 error: Your local changes to the following files would be overwritten by merge:  
         .vscode/  
 Please commit your changes or stash them before you merge.  
