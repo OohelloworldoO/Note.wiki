@@ -91,7 +91,8 @@ Master分支是上線版本，而合併回Develop分支的目的，是因為可�
 容易遭遇的問題:多個Feature合併時容易遇到衝突，顧Feature branch的功能最好切越小越好  
 並且縮短開發時程，降低衝突機率  
 
-
+### Markdown語法  
+https://markdown.tw/#precode  
 
 
 參考資料來源:  
