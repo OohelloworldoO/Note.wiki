@@ -52,10 +52,11 @@ git pull origin/mybranch          # pull works
 </code></pre>
 
  * 強制蓋過本地端  
-`
-git reset --hard FETCH_HEAD
-git pull origin + 分支
-`
+`  
+git reset --hard FETCH_HEAD  
+git pull origin + 分支  
+`  
+
 [建立表格](https://hackmd.io/c/tutorials-tw/%2Fs%2Fhow-to-create-table-tw)  
 ### git上的三種工作流程  
 #### 工作流程  
